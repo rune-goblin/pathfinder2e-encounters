@@ -28,11 +28,12 @@
     --progressbar-danger-track-border-width: var(--border-width-1);
   }
   .section-title {
-    font-family: var(--font-sans);
-    font-size: var(--font-size-xl);
+    font-family: var(--body-xl-font-family);
+    font-size: var(--body-xl-font-size);
     font-weight: var(--font-weight-bold);
+    line-height: var(--body-xl-line-height);
     text-transform: none;
-    letter-spacing: normal;
+    letter-spacing: var(--body-xl-letter-spacing);
     margin: 0 0 var(--space-8, 8px);
     color: var(--text-primary);
   }

@@ -17,14 +17,15 @@
     "--card-default-title-font-family": "--font-sans",
     "--card-default-title-font-size": "--font-size-lg",
     "--card-default-title-font-weight": "--font-weight-normal",
-    "--card-default-title-line-height": "--line-height-sm",
+    "--card-default-title-line-height": "--line-height-tighter",
     "--card-default-icon-size": "--icon-size-lg",
     "--card-default-body": "--text-secondary",
     "--card-default-body-font-family": "--font-sans",
     "--card-default-body-font-size": "--font-size-md",
     "--card-default-body-font-weight": "--font-weight-normal",
-    "--card-default-body-line-height": "--line-height-md",
+    "--card-default-body-line-height": "--line-height-normal",
     "--card-hover-border": "--border-neutral",
     "--card-hover-shadow": "--shadow-sm"
-  }
+  },
+  "schemaVersion": 38
 }

@@ -4,8 +4,8 @@
   "createdAt": "2026-05-28T01:20:38.464Z",
   "updatedAt": "2026-05-28T01:20:38.464Z",
   "aliases": {
-    "--stat-primary-surface": "--surface-primary",
-    "--stat-primary-border": "--border-primary",
+    "--stat-primary-surface": "--surface-brand",
+    "--stat-primary-border": "--border-brand",
     "--stat-primary-radius": "--radius-md",
     "--stat-primary-padding": "--space-16",
     "--stat-primary-value-text": "--text-primary",
@@ -15,7 +15,7 @@
     "--stat-primary-label-text": "--text-secondary",
     "--stat-primary-label-font-family": "--font-sans",
     "--stat-primary-label-font-size": "--font-size-sm",
-    "--stat-primary-hover-surface": "--surface-primary-high",
+    "--stat-primary-hover-surface": "--surface-brand-high",
     "--stat-subtle-surface": "--surface-neutral",
     "--stat-subtle-border": "--border-neutral",
     "--stat-subtle-radius": "--radius-md",
@@ -28,5 +28,6 @@
     "--stat-subtle-label-font-family": "--font-sans",
     "--stat-subtle-label-font-size": "--font-size-sm",
     "--stat-subtle-hover-surface": "--surface-neutral-high"
-  }
+  },
+  "schemaVersion": 38
 }

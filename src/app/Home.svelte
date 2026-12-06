@@ -25,6 +25,7 @@
     type Metadata,
   } from './encounter';
   import { loadCreatures } from './creatures-store';
+  import type { TraitTerm } from './trait-filter';
 
   let creatures = $state<Creature[]>([]);
   let metadata = $state<Metadata | null>(null);
@@ -38,7 +39,7 @@
   // Filters shared between CreatureFilters (UI) and CreatureTable (filtered derivation).
   let size = $state<string[]>([]);
   let family = $state<string[]>([]);
-  let trait = $state<string[]>([]);
+  let trait = $state<TraitTerm[]>([]);
   let creatureType = $state<string[]>([]);
   let rarity = $state<string[]>([]);
   let remasterOnly = $state(false);
@@ -120,12 +121,12 @@
       <section class="main">
         <CreatureTable
           {creatures}
-          sizeFilter={size}
-          familyFilter={family}
-          traitFilter={trait}
-          creatureTypeFilter={creatureType}
-          rarityFilter={rarity}
-          {remasterOnly}
+          bind:sizeFilter={size}
+          bind:familyFilter={family}
+          bind:traitFilter={trait}
+          bind:creatureTypeFilter={creatureType}
+          bind:rarityFilter={rarity}
+          bind:remasterOnly
           onAdd={addCreature}
         />
 
@@ -181,7 +182,6 @@
     margin: 0 0 var(--space-16, 16px);
   }
   header h1 {
-    font-family: var(--font-display, serif);
     color: var(--text-primary);
     margin: 0;
   }
@@ -214,14 +214,17 @@
     align-items: flex-end;
     gap: var(--space-8, 8px);
     /* Match the Input box height so the block vertically centers on the inputs */
-    min-height: calc(var(--font-size-sm, 14px) * var(--line-height-sm, 1.4) + var(--space-8, 8px) * 2.5);
+    min-height: calc(var(--font-size-sm, 14px) * var(--line-height-tighter, 1.4) + var(--space-8, 8px) * 2.5);
     justify-content: center;
   }
   .attribution {
     display: inline-flex;
     align-items: center;
     color: var(--text-secondary, #bbb);
-    font-size: var(--font-size-sm, 12px);
+    font-family: var(--body-sm-font-family);
+    font-size: var(--body-sm-font-size);
+    font-weight: var(--body-sm-font-weight);
+    letter-spacing: var(--body-sm-letter-spacing);
     text-decoration: underline dotted;
     text-underline-offset: 0.2em;
     line-height: 1;
@@ -232,7 +235,10 @@
     border: 0;
     padding: 0;
     color: var(--text-secondary, #bbb);
-    font-size: var(--font-size-sm, 12px);
+    font-family: var(--body-sm-font-family);
+    font-size: var(--body-sm-font-size);
+    font-weight: var(--body-sm-font-weight);
+    letter-spacing: var(--body-sm-letter-spacing);
     text-decoration: underline dotted;
     text-underline-offset: 0.2em;
     line-height: 1;
@@ -266,7 +272,6 @@
     grid-column: 1;
   }
   .ai-disclosure-inner h2 {
-    font-family: var(--font-display, serif);
     color: var(--text-primary);
     margin: 0;
   }

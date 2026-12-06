@@ -4,13 +4,15 @@
   import Dialog from '@motion-proto/live-tokens/components/Dialog.svelte';
   import AddButton from './AddButton.svelte';
   import OpenInNewButton from './OpenInNewButton.svelte';
+  import FilterChipBar from './FilterChipBar.svelte';
   import { aonUrl, sizeLabel, type Creature, type ColumnKey } from './encounter';
+  import { matchesTraits, type TraitTerm } from './trait-filter';
 
   interface Props {
     creatures: Creature[];
     sizeFilter: string[];
     familyFilter: string[];
-    traitFilter: string[];
+    traitFilter: TraitTerm[];
     creatureTypeFilter: string[];
     rarityFilter: string[];
     remasterOnly: boolean;
@@ -19,12 +21,12 @@
 
   let {
     creatures,
-    sizeFilter,
-    familyFilter,
-    traitFilter,
-    creatureTypeFilter,
-    rarityFilter,
-    remasterOnly,
+    sizeFilter = $bindable(),
+    familyFilter = $bindable(),
+    traitFilter = $bindable(),
+    creatureTypeFilter = $bindable(),
+    rarityFilter = $bindable(),
+    remasterOnly = $bindable(),
     onAdd,
   }: Props = $props();
 
@@ -77,7 +79,7 @@
       if (c.level < minL || c.level > maxL) return false;
       if (sizeFilter.length && !sizeFilter.includes(c.size)) return false;
       if (familyFilter.length && !familyFilter.includes(c.family)) return false;
-      if (traitFilter.length && !traitFilter.some((t) => c.traits.includes(t))) return false;
+      if (!matchesTraits(c.traits, traitFilter)) return false;
       if (creatureTypeFilter.length && !creatureTypeFilter.includes(c.creature_type)) return false;
       if (rarityFilter.length && !rarityFilter.includes(c.rarity)) return false;
       if (remasterOnly && !c.remaster) return false;
@@ -99,6 +101,7 @@
     <div class="search-field">
       <Input type="search" label="Search" bind:value={name} placeholder="Creature name…" />
     </div>
+    <span class="match-count"><strong>{filtered.length}</strong> match{filtered.length === 1 ? '' : 'es'}</span>
     <div class="narrow">
       <Input type="number" label="Min level" bind:value={minLevel} />
     </div>
@@ -106,8 +109,15 @@
       <Input type="number" label="Max level" bind:value={maxLevel} />
     </div>
   </div>
+  <FilterChipBar
+    bind:size={sizeFilter}
+    bind:family={familyFilter}
+    bind:trait={traitFilter}
+    bind:creatureType={creatureTypeFilter}
+    bind:rarity={rarityFilter}
+    bind:remasterOnly
+  />
   <div class="row-count">
-    <span><strong>{filtered.length}</strong> matching creature{filtered.length === 1 ? '' : 's'}.</span>
     <span>Click <AddButton decorative /> or double-click a row to add.</span>
   </div>
   {#snippet cols()}
@@ -202,7 +212,7 @@
 {/if}
 
 <Dialog
-  bind:show={showColumnsDialog}
+  bind:open={showColumnsDialog}
   title="Columns"
   width="320px"
   onclose={() => (showColumnsDialog = false)}
@@ -234,11 +244,12 @@
   .creatures-panel { min-width: 0; }
 
   .section-title {
-    font-family: var(--font-sans);
-    font-size: var(--font-size-xl);
+    font-family: var(--body-xl-font-family);
+    font-size: var(--body-xl-font-size);
     font-weight: var(--font-weight-bold);
+    line-height: var(--body-xl-line-height);
     text-transform: none;
-    letter-spacing: normal;
+    letter-spacing: var(--body-xl-letter-spacing);
     margin: 0 0 var(--space-8, 8px);
     color: var(--text-primary);
   }
@@ -251,6 +262,17 @@
     margin-bottom: var(--space-8, 8px);
   }
   .table-controls .search-field { flex: 1; min-width: 240px; }
+  .match-count {
+    align-self: center;
+    margin-top: var(--space-16, 16px);
+    color: var(--text-secondary);
+    font-family: var(--body-sm-font-family);
+    font-size: var(--body-sm-font-size);
+    font-weight: var(--body-sm-font-weight);
+    line-height: var(--body-sm-line-height);
+    letter-spacing: var(--body-sm-letter-spacing);
+    white-space: nowrap;
+  }
   .narrow { min-width: 100px; max-width: 140px; }
 
   /* Split-table pattern: header and body are separate <table>s sharing a
@@ -275,8 +297,11 @@
 
   .row-count {
     color: var(--text-secondary, #bbb);
-    font-family: var(--font-sans);
-    font-size: 14px;
+    font-family: var(--body-sm-font-family);
+    font-size: var(--body-sm-font-size);
+    font-weight: var(--body-sm-font-weight);
+    line-height: var(--body-sm-line-height);
+    letter-spacing: var(--body-sm-letter-spacing);
     margin: var(--space-8, 8px) 0 0;
     display: flex;
     justify-content: space-between;
@@ -287,7 +312,11 @@
   .sortable { cursor: pointer; user-select: none; }
   .sortable:hover { color: var(--text-primary); }
   .traits {
-    font-size: var(--font-size-xs, 12px);
+    font-family: var(--body-xs-font-family);
+    font-size: var(--body-xs-font-size);
+    font-weight: var(--body-xs-font-weight);
+    line-height: var(--body-xs-line-height);
+    letter-spacing: var(--body-xs-letter-spacing);
     color: var(--text-tertiary);
   }
   .traits-ellipsis {
@@ -314,7 +343,7 @@
     border: var(--tooltip-border-width) solid var(--tooltip-border);
     border-radius: var(--tooltip-radius);
     box-shadow: var(--tooltip-shadow);
-    max-width: var(--tooltip-max-width, 20rem);
+    max-width: 20rem;
     white-space: normal;
     overflow-wrap: anywhere;
     pointer-events: none;
@@ -357,8 +386,11 @@
     border-radius: var(--radius-sm, 4px);
     padding: 2px 8px;
     cursor: pointer;
-    font-size: var(--font-size-sm, 14px);
+    font-family: var(--body-sm-font-family);
+    font-size: var(--body-sm-font-size);
+    font-weight: var(--body-sm-font-weight);
     line-height: 1;
+    letter-spacing: var(--body-sm-letter-spacing);
   }
   .icon-btn:hover { background: var(--surface-neutral-higher, #444); }
   /* Fill the containing <th class="action-cell"> so hover paints the whole cell,
@@ -391,7 +423,11 @@
     align-items: center;
     gap: var(--space-8, 8px);
     color: var(--text-primary, #eee);
-    font-size: var(--font-size-sm, 14px);
+    font-family: var(--body-sm-font-family);
+    font-size: var(--body-sm-font-size);
+    font-weight: var(--body-sm-font-weight);
+    line-height: var(--body-sm-line-height);
+    letter-spacing: var(--body-sm-letter-spacing);
     cursor: pointer;
   }
   .col-toggle input { cursor: pointer; }

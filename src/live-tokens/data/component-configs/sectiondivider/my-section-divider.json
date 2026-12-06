@@ -19,18 +19,12 @@
     "--sectiondivider-lg-title-font-weight": "--font-weight-bold",
     "--sectiondivider-md-title-font-weight": "--font-weight-bold",
     "--sectiondivider-sm-title-font-weight": "--font-weight-bold",
-    "--sectiondivider-lg-title-line-height": "--line-height-md",
-    "--sectiondivider-md-title-line-height": "--line-height-md",
-    "--sectiondivider-sm-title-line-height": "--line-height-md",
+    "--sectiondivider-lg-title-line-height": "--line-height-normal",
+    "--sectiondivider-md-title-line-height": "--line-height-normal",
+    "--sectiondivider-sm-title-line-height": "--line-height-normal",
     "--sectiondivider-lg-title-letter-padding": "--letter-spacing-normal",
     "--sectiondivider-md-title-letter-padding": "--letter-spacing-normal",
     "--sectiondivider-sm-title-letter-padding": "--letter-spacing-normal",
-    "--sectiondivider-lg-title-outline-width": "--border-width-4",
-    "--sectiondivider-md-title-outline-width": "--border-width-4",
-    "--sectiondivider-sm-title-outline-width": "--border-width-4",
-    "--sectiondivider-lg-title-outline-color": "--surface-canvas-lowest",
-    "--sectiondivider-md-title-outline-color": "--surface-accent-lowest",
-    "--sectiondivider-sm-title-outline-color": "--surface-canvas-lowest",
     "--sectiondivider-lg-description": "--text-alternate",
     "--sectiondivider-md-description": "--text-secondary",
     "--sectiondivider-sm-description": "--text-secondary",
@@ -43,9 +37,9 @@
     "--sectiondivider-lg-description-font-weight": "--font-weight-medium",
     "--sectiondivider-md-description-font-weight": "--font-weight-medium",
     "--sectiondivider-sm-description-font-weight": "--font-weight-medium",
-    "--sectiondivider-lg-description-line-height": "--line-height-md",
-    "--sectiondivider-md-description-line-height": "--line-height-md",
-    "--sectiondivider-sm-description-line-height": "--line-height-md",
+    "--sectiondivider-lg-description-line-height": "--line-height-normal",
+    "--sectiondivider-md-description-line-height": "--line-height-normal",
+    "--sectiondivider-sm-description-line-height": "--line-height-normal",
     "--sectiondivider-lg-radius": "--radius-lg",
     "--sectiondivider-md-radius": "--radius-lg",
     "--sectiondivider-sm-radius": "--radius-lg",
@@ -99,7 +93,23 @@
     "--sectiondivider-md-description-display": "none",
     "--sectiondivider-sm-description-display": "none",
     "--sectiondivider-sm-hairline": "below-label",
-    "--sectiondivider-lg-background": {
+    "--sectiondivider-md-hairline": "below-label",
+    "--sectiondivider-lg-title-padding": "--space-2",
+    "--sectiondivider-md-title-padding": "--space-2",
+    "--sectiondivider-sm-title-padding": "--space-2",
+    "--sectiondivider-lg-title-padding-top": "--space-2",
+    "--sectiondivider-md-title-padding-top": "--space-2",
+    "--sectiondivider-sm-title-padding-top": "--space-2",
+    "--sectiondivider-lg-title-padding-right": "--space-2",
+    "--sectiondivider-md-title-padding-right": "--space-2",
+    "--sectiondivider-sm-title-padding-right": "--space-2",
+    "--sectiondivider-lg-title-padding-bottom": "--space-2",
+    "--sectiondivider-md-title-padding-bottom": "--space-2",
+    "--sectiondivider-sm-title-padding-bottom": "--space-2",
+    "--sectiondivider-lg-title-padding-left": "--space-2",
+    "--sectiondivider-md-title-padding-left": "--space-0",
+    "--sectiondivider-sm-title-padding-left": "--space-2",
+    "--sectiondivider-lg-surface": {
       "kind": "gradient",
       "value": {
         "type": "none",
@@ -123,7 +133,7 @@
         ]
       }
     },
-    "--sectiondivider-md-background": {
+    "--sectiondivider-md-surface": {
       "kind": "gradient",
       "value": {
         "type": "none",
@@ -147,7 +157,7 @@
         ]
       }
     },
-    "--sectiondivider-sm-background": {
+    "--sectiondivider-sm-surface": {
       "kind": "gradient",
       "value": {
         "type": "none",
@@ -167,26 +177,10 @@
           }
         ]
       }
-    },
-    "--sectiondivider-md-hairline": "below-label",
-    "--sectiondivider-lg-title-padding": "--space-2",
-    "--sectiondivider-md-title-padding": "--space-2",
-    "--sectiondivider-sm-title-padding": "--space-2",
-    "--sectiondivider-lg-title-padding-top": "--space-2",
-    "--sectiondivider-md-title-padding-top": "--space-2",
-    "--sectiondivider-sm-title-padding-top": "--space-2",
-    "--sectiondivider-lg-title-padding-right": "--space-2",
-    "--sectiondivider-md-title-padding-right": "--space-2",
-    "--sectiondivider-sm-title-padding-right": "--space-2",
-    "--sectiondivider-lg-title-padding-bottom": "--space-2",
-    "--sectiondivider-md-title-padding-bottom": "--space-2",
-    "--sectiondivider-sm-title-padding-bottom": "--space-2",
-    "--sectiondivider-lg-title-padding-left": "--space-2",
-    "--sectiondivider-md-title-padding-left": "--space-0",
-    "--sectiondivider-sm-title-padding-left": "--space-2"
+    }
   },
   "config": {
     "--sectiondivider-md-color-family": "accent"
   },
-  "schemaVersion": 11
+  "schemaVersion": 38
 }

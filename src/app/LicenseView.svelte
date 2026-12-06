@@ -32,7 +32,7 @@
   <button class="close" onclick={onClose} aria-label="Close license information" title="Close">×</button>
 
   <div class="tabs">
-    <TabBar {tabs} selectedTab={selected} ontabChange={(id) => (selected = id)} />
+    <TabBar {tabs} value={selected} onchange={(id) => (selected = id)} />
   </div>
 
   {#if selected === 'game'}
@@ -126,7 +126,10 @@
     border: 0;
     padding: var(--space-8);
     line-height: 1;
-    font-size: var(--font-size-4xl);
+    font-family: var(--heading-xl-font-family);
+    font-size: var(--heading-xl-font-size);
+    font-weight: var(--heading-xl-font-weight);
+    letter-spacing: var(--heading-xl-letter-spacing);
     color: var(--text-tertiary);
     cursor: pointer;
     border-radius: var(--radius-sm);
@@ -192,7 +195,11 @@
     margin-top: 0;
   }
   .source-list li {
-    font-size: var(--font-size-sm);
+    font-family: var(--body-sm-font-family);
+    font-size: var(--body-sm-font-size);
+    font-weight: var(--body-sm-font-weight);
+    line-height: var(--body-sm-line-height);
+    letter-spacing: var(--body-sm-letter-spacing);
     margin-bottom: var(--space-2);
   }
   .source-list li.no-match {

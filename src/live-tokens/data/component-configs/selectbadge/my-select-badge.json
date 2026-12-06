@@ -10,8 +10,6 @@
     "--selectbadge-default-frame-border-width": "--border-width-1",
     "--selectbadge-hover-frame-border-width": "--border-width-1",
     "--selectbadge-selected-frame-border-width": "--border-width-1",
-    "--selectbadge-default-frame-border-color": "--border-neutral-medium",
-    "--selectbadge-default-dot-border-color": "--border-neutral-medium",
     "--selectbadge-default-dot-fill": "transparent",
     "--selectbadge-default-frame-surface": "color-mix(in srgb, var(--color-neutral-900) 30%, transparent)",
     "--selectbadge-label-text-transform": "none",
@@ -25,14 +23,16 @@
     "--selectbadge-default-frame-padding": "--space-4",
     "--selectbadge-hover-frame-padding": "--space-4",
     "--selectbadge-selected-frame-padding": "--space-4",
-    "--selectbadge-hover-frame-border-color": "--border-brand-medium",
     "--selectbadge-hover-frame-surface": "--color-neutral-850",
-    "--selectbadge-hover-dot-border-color": "--border-brand-strong",
     "--selectbadge-hover-label": "--text-brand",
-    "--selectbadge-default-label-line-height": "--line-height-sm",
-    "--selectbadge-hover-label-line-height": "--line-height-sm",
-    "--selectbadge-selected-label-line-height": "--line-height-sm"
+    "--selectbadge-default-label-line-height": "--line-height-tighter",
+    "--selectbadge-hover-label-line-height": "--line-height-tighter",
+    "--selectbadge-selected-label-line-height": "--line-height-tighter",
+    "--selectbadge-default-frame-border": "--border-neutral-medium",
+    "--selectbadge-default-dot-border": "--border-neutral-medium",
+    "--selectbadge-hover-frame-border": "--border-brand-medium",
+    "--selectbadge-hover-dot-border": "--border-brand-strong"
   },
   "config": {},
-  "schemaVersion": 11
+  "schemaVersion": 38
 }

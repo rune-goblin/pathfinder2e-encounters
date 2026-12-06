@@ -1,3 +1,17 @@
+<script lang="ts" module>
+  import type { CatalogueEntry } from '@motion-proto/live-tokens';
+
+  export const catalogue = {
+    description: 'A pill that toggles one value in a multi-select filter.',
+    whenToUse: 'the reader picks any number of values from a short, visible set to filter a list.',
+    whenNotToUse: [
+      { when: 'the reader picks exactly one value from the set.', use: 'segmentedcontrol' },
+      { when: 'the pill labels an item and takes no input.', use: 'badge' },
+      { when: 'a single setting turns on or off.', use: 'toggle' },
+    ],
+  } satisfies CatalogueEntry;
+</script>
+
 <script lang="ts">
   import type { Snippet } from 'svelte';
 
@@ -49,7 +63,7 @@
     --selectbadge-default-label-font-family: var(--font-sans);
     --selectbadge-default-label-font-size: var(--font-size-xs);
     --selectbadge-default-label-font-weight: var(--font-weight-semibold);
-    --selectbadge-default-label-line-height: var(--line-height-xs);
+    --selectbadge-default-label-line-height: var(--line-height-none);
 
     /* Hover */
     --selectbadge-hover-frame-surface: var(--surface-brand-lower);
@@ -65,7 +79,7 @@
     --selectbadge-hover-label-font-family: var(--font-sans);
     --selectbadge-hover-label-font-size: var(--font-size-xs);
     --selectbadge-hover-label-font-weight: var(--font-weight-semibold);
-    --selectbadge-hover-label-line-height: var(--line-height-xs);
+    --selectbadge-hover-label-line-height: var(--line-height-none);
 
     /* Selected */
     --selectbadge-selected-frame-surface: var(--surface-brand-high);
@@ -81,7 +95,7 @@
     --selectbadge-selected-label-font-family: var(--font-sans);
     --selectbadge-selected-label-font-size: var(--font-size-xs);
     --selectbadge-selected-label-font-weight: var(--font-weight-semibold);
-    --selectbadge-selected-label-line-height: var(--line-height-xs);
+    --selectbadge-selected-label-line-height: var(--line-height-none);
   }
 
   .select-badge {
@@ -114,7 +128,7 @@
   }
 
   .select-badge:focus-visible {
-    outline: var(--border-width-2, 2px) solid var(--border-focus, currentColor);
+    outline: var(--border-width-2) solid currentColor;
     outline-offset: 2px;
   }
 

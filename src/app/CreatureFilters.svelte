@@ -5,12 +5,13 @@
   import Toggle from '@motion-proto/live-tokens/components/Toggle.svelte';
   import SelectBadge from '../components/SelectBadge.svelte';
   import { filterOptions, type Metadata } from './encounter';
+  import { addTrait, removeTrait, type TraitTerm } from './trait-filter';
 
   interface Props {
     metadata: Metadata;
     size: string[];
     family: string[];
-    trait: string[];
+    trait: TraitTerm[];
     creatureType: string[];
     rarity: string[];
     remasterOnly: boolean;
@@ -35,7 +36,8 @@
   let traitSearch = $state('');
   let familySearch = $state('');
 
-  const visibleTraits = $derived(filterOptions(metadata.traits, trait, traitSearch));
+  const traitValues = $derived(trait.map((t) => t.value));
+  const visibleTraits = $derived(filterOptions(metadata.traits, traitValues, traitSearch));
   const visibleFamilies = $derived(filterOptions(metadata.families, family, familySearch));
 
   function toggle(arr: string[], value: string): string[] {
@@ -62,7 +64,7 @@
   <CollapsibleSection
     variant="container"
     label="Size"
-    expanded={sizeExpanded}
+    open={sizeExpanded}
     ontoggle={() => (sizeExpanded = !sizeExpanded)}
   >
     {#snippet summary()}
@@ -82,7 +84,7 @@
   <CollapsibleSection
     variant="container"
     label="Family"
-    expanded={familyExpanded}
+    open={familyExpanded}
     ontoggle={() => (familyExpanded = !familyExpanded)}
   >
     {#snippet summary()}
@@ -107,7 +109,7 @@
   <CollapsibleSection
     variant="container"
     label="Trait"
-    expanded={traitExpanded}
+    open={traitExpanded}
     ontoggle={() => (traitExpanded = !traitExpanded)}
   >
     {#snippet summary()}
@@ -124,7 +126,11 @@
     />
     <div class="badges scroll">
       {#each visibleTraits as opt (opt)}
-        <SelectBadge selected={trait.includes(opt)} label={opt} onclick={() => (trait = toggle(trait, opt))} />
+        <SelectBadge
+          selected={traitValues.includes(opt)}
+          label={opt}
+          onclick={() => (trait = traitValues.includes(opt) ? removeTrait(trait, opt) : addTrait(trait, opt))}
+        />
       {/each}
     </div>
   </CollapsibleSection>
@@ -132,7 +138,7 @@
   <CollapsibleSection
     variant="container"
     label="Creature type"
-    expanded={creatureTypeExpanded}
+    open={creatureTypeExpanded}
     ontoggle={() => (creatureTypeExpanded = !creatureTypeExpanded)}
   >
     {#snippet summary()}
@@ -152,7 +158,7 @@
   <CollapsibleSection
     variant="container"
     label="Rarity"
-    expanded={rarityExpanded}
+    open={rarityExpanded}
     ontoggle={() => (rarityExpanded = !rarityExpanded)}
   >
     {#snippet summary()}
@@ -193,17 +199,18 @@
     border: 0;
     padding: 0;
     cursor: pointer;
-    color: var(--toggle-label-text, var(--text-primary));
+    color: var(--toggle-label);
     font-family: var(--toggle-label-font-family, var(--font-sans));
     font-size: var(--toggle-label-font-size, var(--font-size-sm));
     font-weight: var(--toggle-label-font-weight, var(--font-weight-normal));
   }
   .section-title {
-    font-family: var(--font-sans);
-    font-size: var(--font-size-xl);
+    font-family: var(--body-xl-font-family);
+    font-size: var(--body-xl-font-size);
     font-weight: var(--font-weight-bold);
+    line-height: var(--body-xl-line-height);
     text-transform: none;
-    letter-spacing: normal;
+    letter-spacing: var(--body-xl-letter-spacing);
     margin: 0;
     color: var(--text-primary);
   }

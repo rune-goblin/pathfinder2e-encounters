@@ -88,11 +88,12 @@
 
 <style>
   .section-title {
-    font-family: var(--font-sans);
-    font-size: var(--font-size-xl);
+    font-family: var(--body-xl-font-family);
+    font-size: var(--body-xl-font-size);
     font-weight: var(--font-weight-bold);
+    line-height: var(--body-xl-line-height);
     text-transform: none;
-    letter-spacing: normal;
+    letter-spacing: var(--body-xl-letter-spacing);
     margin: 0 0 var(--space-8, 8px);
     color: var(--text-primary);
   }
@@ -118,7 +119,15 @@
     flex-wrap: wrap;
     transition: background 0.3s ease, color 0.3s ease;
   }
-  .totals small { opacity: 0.85; font-size: var(--font-size-xs, 12px); color: inherit; }
+  .totals small {
+    opacity: 0.85;
+    font-family: var(--body-xs-font-family);
+    font-size: var(--body-xs-font-size);
+    font-weight: var(--body-xs-font-weight);
+    line-height: var(--body-xs-line-height);
+    letter-spacing: var(--body-xs-letter-spacing);
+    color: inherit;
+  }
   /* site.css applies `strong { color: var(--text-primary) }` globally, which
      would clobber the dynamic inline color on the wrapper. Force inherit so
      the totals text follows the active stage's chosen text color. */
@@ -136,8 +145,11 @@
     color: var(--text-tertiary, #999);
     text-align: center;
     padding: var(--space-16, 16px);
-    font-family: var(--font-sans);
-    font-size: var(--font-size-md);
+    font-family: var(--body-md-font-family);
+    font-size: var(--body-md-font-size);
+    font-weight: var(--body-md-font-weight);
+    line-height: var(--body-md-line-height);
+    letter-spacing: var(--body-md-letter-spacing);
   }
   .encounter-item {
     display: grid;
@@ -152,8 +164,22 @@
     flex-direction: column;
     gap: 2px;
   }
-  .info .title { font-size: var(--font-size-sm, 14px); color: var(--text-primary); }
-  .info .cost { font-size: var(--font-size-xs, 12px); color: var(--text-tertiary); }
+  .info .title {
+    font-family: var(--body-sm-font-family);
+    font-size: var(--body-sm-font-size);
+    font-weight: var(--body-sm-font-weight);
+    line-height: var(--body-sm-line-height);
+    letter-spacing: var(--body-sm-letter-spacing);
+    color: var(--text-primary);
+  }
+  .info .cost {
+    font-family: var(--body-xs-font-family);
+    font-size: var(--body-xs-font-size);
+    font-weight: var(--body-xs-font-weight);
+    line-height: var(--body-xs-line-height);
+    letter-spacing: var(--body-xs-letter-spacing);
+    color: var(--text-tertiary);
+  }
 
   .icon-btn {
     background: var(--surface-neutral-high, #333);
@@ -162,8 +188,11 @@
     border-radius: var(--radius-sm, 4px);
     padding: 2px 8px;
     cursor: pointer;
-    font-size: var(--font-size-sm, 14px);
+    font-family: var(--body-sm-font-family);
+    font-size: var(--body-sm-font-size);
+    font-weight: var(--body-sm-font-weight);
     line-height: 1;
+    letter-spacing: var(--body-sm-letter-spacing);
   }
   .icon-btn:hover { background: var(--surface-neutral-higher, #444); }
 </style>

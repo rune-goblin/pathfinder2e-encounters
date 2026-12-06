@@ -32,9 +32,11 @@
     background: transparent;
     border: 0;
     padding: var(--space-8, 8px);
-    font-size: var(--font-size-md);
+    font-family: var(--body-md-font-family);
+    font-size: var(--body-md-font-size);
     font-weight: 600;
     line-height: 1;
+    letter-spacing: var(--body-md-letter-spacing);
     cursor: pointer;
     transition: background var(--duration-150, 150ms), color var(--duration-150, 150ms);
   }

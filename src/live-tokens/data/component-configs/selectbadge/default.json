@@ -17,7 +17,7 @@
     "--selectbadge-default-label-font-family": "--font-sans",
     "--selectbadge-default-label-font-size": "--font-size-xs",
     "--selectbadge-default-label-font-weight": "--font-weight-semibold",
-    "--selectbadge-default-label-line-height": "--line-height-xs",
+    "--selectbadge-default-label-line-height": "--line-height-none",
     "--selectbadge-hover-frame-surface": "--surface-brand-lower",
     "--selectbadge-hover-frame-border": "--border-brand",
     "--selectbadge-hover-frame-border-width": "--border-width-1",
@@ -31,7 +31,7 @@
     "--selectbadge-hover-label-font-family": "--font-sans",
     "--selectbadge-hover-label-font-size": "--font-size-xs",
     "--selectbadge-hover-label-font-weight": "--font-weight-semibold",
-    "--selectbadge-hover-label-line-height": "--line-height-xs",
+    "--selectbadge-hover-label-line-height": "--line-height-none",
     "--selectbadge-selected-frame-surface": "--surface-brand-high",
     "--selectbadge-selected-frame-border": "--border-brand",
     "--selectbadge-selected-frame-border-width": "--border-width-1",
@@ -45,6 +45,7 @@
     "--selectbadge-selected-label-font-family": "--font-sans",
     "--selectbadge-selected-label-font-size": "--font-size-xs",
     "--selectbadge-selected-label-font-weight": "--font-weight-semibold",
-    "--selectbadge-selected-label-line-height": "--line-height-xs"
-  }
+    "--selectbadge-selected-label-line-height": "--line-height-none"
+  },
+  "schemaVersion": 38
 }

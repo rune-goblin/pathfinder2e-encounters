@@ -17,13 +17,13 @@
     "--card-default-title-font-family": "--font-sans",
     "--card-default-title-font-size": "--font-size-lg",
     "--card-default-title-font-weight": "--font-weight-normal",
-    "--card-default-title-line-height": "--line-height-sm",
+    "--card-default-title-line-height": "--line-height-tighter",
     "--card-default-icon-size": "--icon-size-lg",
     "--card-default-body": "--text-secondary",
     "--card-default-body-font-family": "--font-sans",
     "--card-default-body-font-size": "--font-size-md",
     "--card-default-body-font-weight": "--font-weight-normal",
-    "--card-default-body-line-height": "--line-height-md",
+    "--card-default-body-line-height": "--line-height-normal",
     "--card-hover-border": "--border-neutral-strong",
     "--card-hover-shadow": "--shadow-md",
     "--card-default-header-padding-top": "--space-12",
@@ -36,5 +36,5 @@
     "--card-default-body-padding-left": "--space-16"
   },
   "config": {},
-  "schemaVersion": 8
+  "schemaVersion": 38
 }

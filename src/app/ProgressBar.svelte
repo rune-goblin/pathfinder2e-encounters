@@ -167,11 +167,7 @@
     isolation: isolate;
     background: var(--tooltip-surface);
     color: var(--tooltip-text);
-    padding:
-      var(--tooltip-padding-top, var(--tooltip-padding))
-      var(--tooltip-padding-right, calc(var(--tooltip-padding) * 2))
-      var(--tooltip-padding-bottom, var(--tooltip-padding))
-      var(--tooltip-padding-left, calc(var(--tooltip-padding) * 2));
+    padding: var(--tooltip-padding) calc(var(--tooltip-padding) * 2);
     border: var(--tooltip-border-width) solid var(--tooltip-border);
     border-radius: var(--tooltip-radius);
     font-family: var(--tooltip-text-font-family);

@@ -4,7 +4,6 @@
   "createdAt": "2026-05-18T18:38:42.743Z",
   "updatedAt": "2026-05-18T21:00:03.751Z",
   "aliases": {
-    "--dialog-overlay-surface": "--overlay-higher",
     "--dialog-surface": "--surface-neutral-lowest",
     "--dialog-border": "--border-neutral-strong",
     "--dialog-border-width": "--border-width-2",
@@ -12,8 +11,8 @@
     "--dialog-shadow": "--shadow-2xl",
     "--dialog-blur": "--blur-none",
     "--dialog-header-surface": "--surface-brand-low",
-    "--dialog-header-border": "--border-brand-subtle",
-    "--dialog-header-border-width": "--border-width-1",
+    "--dialog-header-hairline-color": "--border-brand-subtle",
+    "--dialog-header-hairline-width": "--border-width-1",
     "--dialog-header-padding": "--space-8",
     "--dialog-title": "--text-primary",
     "--dialog-title-font-family": "--font-sans",
@@ -27,9 +26,11 @@
     "--dialog-body-font-family": "--font-sans",
     "--dialog-body-font-size": "--font-size-md",
     "--dialog-body-font-weight": "--font-weight-normal",
-    "--dialog-body-line-height": "--line-height-md",
-    "--dialog-footer-border": "--border-neutral-subtle",
-    "--dialog-footer-border-width": "--border-width-1",
-    "--dialog-footer-padding": "--space-16"
-  }
+    "--dialog-body-line-height": "--line-height-normal",
+    "--dialog-footer-hairline-color": "--border-neutral-subtle",
+    "--dialog-footer-hairline-width": "--border-width-1",
+    "--dialog-footer-padding": "--space-16",
+    "--dialog-scrim-surface": "--scrim-high"
+  },
+  "schemaVersion": 38
 }

@@ -12,7 +12,7 @@
     "--radiobutton-default-label-font-family": "--font-sans",
     "--radiobutton-default-label-font-size": "--font-size-md",
     "--radiobutton-default-label-font-weight": "--font-weight-semibold",
-    "--radiobutton-default-label-line-height": "--line-height-xs",
+    "--radiobutton-default-label-line-height": "--line-height-none",
     "--radiobutton-hover-dot-border-color": "--border-neutral",
     "--radiobutton-hover-dot-border-width": "--border-width-2",
     "--radiobutton-hover-dot-fill": "--text-secondary",
@@ -21,15 +21,16 @@
     "--radiobutton-hover-label-font-family": "--font-sans",
     "--radiobutton-hover-label-font-size": "--font-size-md",
     "--radiobutton-hover-label-font-weight": "--font-weight-semibold",
-    "--radiobutton-hover-label-line-height": "--line-height-xs",
-    "--radiobutton-active-dot-border-color": "--border-neutral",
-    "--radiobutton-active-dot-border-width": "--border-width-2",
-    "--radiobutton-active-dot-fill": "--text-secondary",
-    "--radiobutton-active-dot-size": "--dot-size-50",
-    "--radiobutton-active-label": "--text-primary",
-    "--radiobutton-active-label-font-family": "--font-sans",
-    "--radiobutton-active-label-font-size": "--font-size-md",
-    "--radiobutton-active-label-font-weight": "--font-weight-semibold",
-    "--radiobutton-active-label-line-height": "--line-height-xs"
-  }
+    "--radiobutton-hover-label-line-height": "--line-height-none",
+    "--radiobutton-selected-dot-border-color": "--border-neutral",
+    "--radiobutton-selected-dot-border-width": "--border-width-2",
+    "--radiobutton-selected-dot-fill": "--text-secondary",
+    "--radiobutton-selected-dot-size": "--dot-size-50",
+    "--radiobutton-selected-label": "--text-primary",
+    "--radiobutton-selected-label-font-family": "--font-sans",
+    "--radiobutton-selected-label-font-size": "--font-size-md",
+    "--radiobutton-selected-label-font-weight": "--font-weight-semibold",
+    "--radiobutton-selected-label-line-height": "--line-height-none"
+  },
+  "schemaVersion": 38
 }

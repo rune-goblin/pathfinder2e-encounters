@@ -76,5 +76,6 @@
     "--notification-danger-text-font-size": "--font-size-md",
     "--notification-danger-text-font-weight": "--font-weight-extralight",
     "--notification-danger-text-line-height": "--line-height-normal"
-  }
+  },
+  "schemaVersion": 38
 }

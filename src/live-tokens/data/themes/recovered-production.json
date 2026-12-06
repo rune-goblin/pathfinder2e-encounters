@@ -1,0 +1,3920 @@
+{
+  "name": "Recovered production",
+  "createdAt": "2026-12-06T21:36:26.877Z",
+  "updatedAt": "2026-12-06T21:36:26.877Z",
+  "schemaVersion": 5,
+  "colorsAndType": {
+    "name": "My Theme",
+    "createdAt": "2026-05-19T15:35:49.317Z",
+    "updatedAt": "2026-05-23T12:06:26.944Z",
+    "editorConfigs": {
+      "Neutral": {
+        "baseColor": "#808080",
+        "tintHue": 236,
+        "tintChroma": 0.067,
+        "lightnessCurve": [
+          {
+            "x": 0,
+            "y": 86,
+            "inDx": -16.188139217854378,
+            "inDy": 19,
+            "outDx": 16.188139217854378,
+            "outDy": -19
+          },
+          {
+            "x": 100,
+            "y": 11,
+            "inDx": -45.49158094126201,
+            "inDy": 19,
+            "outDx": 45.49158094126201,
+            "outDy": -19
+          }
+        ],
+        "saturationCurve": [
+          {
+            "x": 0,
+            "y": 76,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 123,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          }
+        ],
+        "grayLightnessCurve": [
+          {
+            "x": 0,
+            "y": 92,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 3,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          }
+        ],
+        "graySaturationCurve": [
+          {
+            "x": 0,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          }
+        ],
+        "scaleCurves": {
+          "Surfaces": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 15,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 67,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 156,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 65,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ]
+          },
+          "Borders": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 25,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 73,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ]
+          },
+          "Text": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 197,
+                "inDx": -13.415374991989074,
+                "inDy": 34,
+                "outDx": 13.415374991989074,
+                "outDy": -34
+              },
+              {
+                "x": 100,
+                "y": 60,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 127,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 2,
+                "inDx": -37.749916095522494,
+                "inDy": 2,
+                "outDx": 37.749916095522494,
+                "outDy": -2
+              }
+            ]
+          }
+        },
+        "curveOffset": {
+          "lightness": 0,
+          "saturation": 0
+        },
+        "overrides": {},
+        "snappedScales": [],
+        "anchorToBase": true
+      },
+      "Alternate": {
+        "baseColor": "#808080",
+        "tintHue": 53,
+        "tintChroma": 0.041,
+        "lightnessCurve": [
+          {
+            "x": 0,
+            "y": 86,
+            "inDx": -16.188139217854378,
+            "inDy": 19,
+            "outDx": 16.188139217854378,
+            "outDy": -19
+          },
+          {
+            "x": 100,
+            "y": 11,
+            "inDx": -45.49158094126201,
+            "inDy": 19,
+            "outDx": 45.49158094126201,
+            "outDy": -19
+          }
+        ],
+        "saturationCurve": [
+          {
+            "x": 0,
+            "y": 76,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 123,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          }
+        ],
+        "grayLightnessCurve": [
+          {
+            "x": 0,
+            "y": 92,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 8,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          }
+        ],
+        "graySaturationCurve": [
+          {
+            "x": 0,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          }
+        ],
+        "scaleCurves": {
+          "Surfaces": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 15,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 67,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 156,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 65,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ]
+          },
+          "Borders": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 25,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 73,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ]
+          },
+          "Text": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 197,
+                "inDx": -13.415374991989074,
+                "inDy": 34,
+                "outDx": 13.415374991989074,
+                "outDy": -34
+              },
+              {
+                "x": 100,
+                "y": 60,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 127,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 2,
+                "inDx": -37.749916095522494,
+                "inDy": 2,
+                "outDx": 37.749916095522494,
+                "outDy": -2
+              }
+            ]
+          }
+        },
+        "curveOffset": {
+          "lightness": 0,
+          "saturation": 0,
+          "Text-lightness": 0
+        },
+        "overrides": {},
+        "snappedScales": [],
+        "anchorToBase": true
+      },
+      "Background": {
+        "baseColor": "#282e2d",
+        "tintHue": 240,
+        "tintChroma": 0.04,
+        "lightnessCurve": [
+          {
+            "x": 0,
+            "y": 86,
+            "inDx": -16.188139217854378,
+            "inDy": 19,
+            "outDx": 16.188139217854378,
+            "outDy": -19
+          },
+          {
+            "x": 100,
+            "y": 11,
+            "inDx": -45.49158094126201,
+            "inDy": 19,
+            "outDx": 45.49158094126201,
+            "outDy": -19
+          }
+        ],
+        "saturationCurve": [
+          {
+            "x": 0,
+            "y": 76,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 123,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          }
+        ],
+        "grayLightnessCurve": [
+          {
+            "x": 0,
+            "y": 92,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 3,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          }
+        ],
+        "graySaturationCurve": [
+          {
+            "x": 0,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          }
+        ],
+        "scaleCurves": {
+          "Surfaces": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 15,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 67,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 156,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 65,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ]
+          },
+          "Borders": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 25,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 73,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ]
+          },
+          "Text": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 188,
+                "inDx": -25.05119014113117,
+                "inDy": 50,
+                "outDx": 25.05119014113117,
+                "outDy": -50
+              },
+              {
+                "x": 100,
+                "y": 89,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 180,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 2,
+                "inDx": -37.749916095522494,
+                "inDy": 2,
+                "outDx": 37.749916095522494,
+                "outDy": -2
+              }
+            ]
+          }
+        },
+        "curveOffset": {
+          "lightness": 0,
+          "saturation": 0
+        },
+        "overrides": {},
+        "snappedScales": [],
+        "anchorToBase": true,
+        "emptyMode": "solid",
+        "emptyStep": "850",
+        "gradientStyle": "linear",
+        "gradientAngle": 180,
+        "gradientReverse": false,
+        "gradientStops": [
+          {
+            "position": 0,
+            "paletteLabel": "800"
+          },
+          {
+            "position": 100,
+            "paletteLabel": "950"
+          }
+        ],
+        "gradientSize": "page"
+      },
+      "Brand": {
+        "baseColor": "#4adeb4",
+        "tintHue": 240,
+        "tintChroma": 0.04,
+        "lightnessCurve": [
+          {
+            "x": 0,
+            "y": 86,
+            "inDx": -16.188139217854378,
+            "inDy": 19,
+            "outDx": 16.188139217854378,
+            "outDy": -19
+          },
+          {
+            "x": 100,
+            "y": 11,
+            "inDx": -45.49158094126201,
+            "inDy": 19,
+            "outDx": 45.49158094126201,
+            "outDy": -19
+          }
+        ],
+        "saturationCurve": [
+          {
+            "x": 0,
+            "y": 76,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 123,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          }
+        ],
+        "grayLightnessCurve": [
+          {
+            "x": 0,
+            "y": 92,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 3,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          }
+        ],
+        "graySaturationCurve": [
+          {
+            "x": 0,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          }
+        ],
+        "scaleCurves": {
+          "Surfaces": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 15,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 67,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 156,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 65,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ]
+          },
+          "Borders": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 25,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 73,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ]
+          },
+          "Text": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 113,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 51,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 127,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 2,
+                "inDx": -37.749916095522494,
+                "inDy": 2,
+                "outDx": 37.749916095522494,
+                "outDy": -2
+              }
+            ]
+          }
+        },
+        "curveOffset": {
+          "lightness": 0,
+          "saturation": 0,
+          "Text-saturation": 6,
+          "Text-lightness": 0
+        },
+        "overrides": {},
+        "snappedScales": [],
+        "anchorToBase": true
+      },
+      "Accent": {
+        "baseColor": "#008582",
+        "tintHue": 240,
+        "tintChroma": 0.04,
+        "lightnessCurve": [
+          {
+            "x": 0,
+            "y": 86,
+            "inDx": -16.188139217854378,
+            "inDy": 19,
+            "outDx": 16.188139217854378,
+            "outDy": -19
+          },
+          {
+            "x": 100,
+            "y": 11,
+            "inDx": -45.49158094126201,
+            "inDy": 19,
+            "outDx": 45.49158094126201,
+            "outDy": -19
+          }
+        ],
+        "saturationCurve": [
+          {
+            "x": 0,
+            "y": 76,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 123,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          }
+        ],
+        "grayLightnessCurve": [
+          {
+            "x": 0,
+            "y": 92,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 3,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          }
+        ],
+        "graySaturationCurve": [
+          {
+            "x": 0,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          }
+        ],
+        "scaleCurves": {
+          "Surfaces": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 15,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 67,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 156,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 65,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ]
+          },
+          "Borders": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 25,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 73,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ]
+          },
+          "Text": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 113,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 51,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 127,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 2,
+                "inDx": -37.749916095522494,
+                "inDy": 2,
+                "outDx": 37.749916095522494,
+                "outDy": -2
+              }
+            ]
+          }
+        },
+        "curveOffset": {
+          "lightness": 0,
+          "saturation": 0
+        },
+        "overrides": {},
+        "snappedScales": [],
+        "anchorToBase": true
+      },
+      "Special": {
+        "baseColor": "#8b5cf6",
+        "tintHue": 240,
+        "tintChroma": 0.04,
+        "lightnessCurve": [
+          {
+            "x": 0,
+            "y": 86,
+            "inDx": -16.188139217854378,
+            "inDy": 19,
+            "outDx": 16.188139217854378,
+            "outDy": -19
+          },
+          {
+            "x": 100,
+            "y": 11,
+            "inDx": -45.49158094126201,
+            "inDy": 19,
+            "outDx": 45.49158094126201,
+            "outDy": -19
+          }
+        ],
+        "saturationCurve": [
+          {
+            "x": 0,
+            "y": 76,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 123,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          }
+        ],
+        "grayLightnessCurve": [
+          {
+            "x": 0,
+            "y": 92,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 3,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          }
+        ],
+        "graySaturationCurve": [
+          {
+            "x": 0,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          }
+        ],
+        "scaleCurves": {
+          "Surfaces": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 15,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 67,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 156,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 65,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ]
+          },
+          "Borders": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 25,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 73,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ]
+          },
+          "Text": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 129,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 25,
+                "y": 99,
+                "inDx": -14.487522876292367,
+                "inDy": 14.232211785417547,
+                "outDx": 23.120259446385028,
+                "outDy": -22.712815143382414
+              },
+              {
+                "x": 100,
+                "y": 51,
+                "inDx": -18.443198204040527,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 127,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 2,
+                "inDx": -37.749916095522494,
+                "inDy": 2,
+                "outDx": 37.749916095522494,
+                "outDy": -2
+              }
+            ]
+          }
+        },
+        "curveOffset": {
+          "lightness": 0,
+          "saturation": 0
+        },
+        "overrides": {},
+        "snappedScales": [],
+        "anchorToBase": true
+      },
+      "Success": {
+        "baseColor": "#009c45",
+        "tintHue": 240,
+        "tintChroma": 0.04,
+        "lightnessCurve": [
+          {
+            "x": 0,
+            "y": 86,
+            "inDx": -16.188139217854378,
+            "inDy": 19,
+            "outDx": 16.188139217854378,
+            "outDy": -19
+          },
+          {
+            "x": 100,
+            "y": 11,
+            "inDx": -45.49158094126201,
+            "inDy": 19,
+            "outDx": 45.49158094126201,
+            "outDy": -19
+          }
+        ],
+        "saturationCurve": [
+          {
+            "x": 0,
+            "y": 76,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 123,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          }
+        ],
+        "grayLightnessCurve": [
+          {
+            "x": 0,
+            "y": 92,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 3,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          }
+        ],
+        "graySaturationCurve": [
+          {
+            "x": 0,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          }
+        ],
+        "scaleCurves": {
+          "Surfaces": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 15,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 67,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 156,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 65,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ]
+          },
+          "Borders": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 25,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 73,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ]
+          },
+          "Text": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 145,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 25,
+                "y": 99,
+                "inDx": -14.487522876292367,
+                "inDy": 14.232211785417547,
+                "outDx": 23.120259446385028,
+                "outDy": -22.712815143382414
+              },
+              {
+                "x": 100,
+                "y": 51,
+                "inDx": -18.443198204040527,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 90,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 26,
+                "y": 84,
+                "inDx": -14.661871885761727,
+                "inDy": 21.608076543058374,
+                "outDx": 21.5348071795068,
+                "outDy": -31.73713189559838
+              },
+              {
+                "x": 100,
+                "y": 16,
+                "inDx": -22.458888084560982,
+                "inDy": 1.1898775100708008,
+                "outDx": 37.749916095522494,
+                "outDy": -2
+              }
+            ]
+          }
+        },
+        "curveOffset": {
+          "lightness": 0,
+          "saturation": 0,
+          "Text-lightness": 0
+        },
+        "overrides": {},
+        "snappedScales": [],
+        "anchorToBase": true
+      },
+      "Warning": {
+        "baseColor": "#ffb01f",
+        "tintHue": 240,
+        "tintChroma": 0.04,
+        "lightnessCurve": [
+          {
+            "x": 0,
+            "y": 86,
+            "inDx": -16.188139217854378,
+            "inDy": 19,
+            "outDx": 16.188139217854378,
+            "outDy": -19
+          },
+          {
+            "x": 100,
+            "y": 11,
+            "inDx": -45.49158094126201,
+            "inDy": 19,
+            "outDx": 45.49158094126201,
+            "outDy": -19
+          }
+        ],
+        "saturationCurve": [
+          {
+            "x": 0,
+            "y": 76,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 123,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          }
+        ],
+        "grayLightnessCurve": [
+          {
+            "x": 0,
+            "y": 92,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 3,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          }
+        ],
+        "graySaturationCurve": [
+          {
+            "x": 0,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          }
+        ],
+        "scaleCurves": {
+          "Surfaces": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 15,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 89,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 116,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 180,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ]
+          },
+          "Borders": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 25,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 73,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ]
+          },
+          "Text": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 117,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 51,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 137,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 2,
+                "inDx": -37.749916095522494,
+                "inDy": 2,
+                "outDx": 37.749916095522494,
+                "outDy": -2
+              }
+            ]
+          }
+        },
+        "curveOffset": {
+          "lightness": 0,
+          "saturation": 0
+        },
+        "overrides": {},
+        "snappedScales": [],
+        "anchorToBase": true
+      },
+      "Info": {
+        "baseColor": "#0080ff",
+        "tintHue": 240,
+        "tintChroma": 0.04,
+        "lightnessCurve": [
+          {
+            "x": 0,
+            "y": 86,
+            "inDx": -16.188139217854378,
+            "inDy": 19,
+            "outDx": 16.188139217854378,
+            "outDy": -19
+          },
+          {
+            "x": 100,
+            "y": 11,
+            "inDx": -45.49158094126201,
+            "inDy": 19,
+            "outDx": 45.49158094126201,
+            "outDy": -19
+          }
+        ],
+        "saturationCurve": [
+          {
+            "x": 0,
+            "y": 76,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 123,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          }
+        ],
+        "grayLightnessCurve": [
+          {
+            "x": 0,
+            "y": 92,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 3,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          }
+        ],
+        "graySaturationCurve": [
+          {
+            "x": 0,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          }
+        ],
+        "scaleCurves": {
+          "Surfaces": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 15,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 67,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 156,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 65,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ]
+          },
+          "Borders": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 25,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 73,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ]
+          },
+          "Text": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 129,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 25,
+                "y": 99,
+                "inDx": -14.487522876292367,
+                "inDy": 14.232211785417547,
+                "outDx": 23.120259446385028,
+                "outDy": -22.712815143382414
+              },
+              {
+                "x": 100,
+                "y": 51,
+                "inDx": -18.443198204040527,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 127,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 2,
+                "inDx": -37.749916095522494,
+                "inDy": 2,
+                "outDx": 37.749916095522494,
+                "outDy": -2
+              }
+            ]
+          }
+        },
+        "curveOffset": {
+          "lightness": 0,
+          "saturation": 0,
+          "Surfaces-lightness": 0,
+          "Surfaces-saturation": -44,
+          "Text-lightness": 0
+        },
+        "overrides": {},
+        "snappedScales": [],
+        "anchorToBase": true
+      },
+      "Danger": {
+        "baseColor": "#d10023",
+        "tintHue": 240,
+        "tintChroma": 0.04,
+        "lightnessCurve": [
+          {
+            "x": 0,
+            "y": 86,
+            "inDx": -16.188139217854378,
+            "inDy": 19,
+            "outDx": 16.188139217854378,
+            "outDy": -19
+          },
+          {
+            "x": 100,
+            "y": 11,
+            "inDx": -45.49158094126201,
+            "inDy": 19,
+            "outDx": 45.49158094126201,
+            "outDy": -19
+          }
+        ],
+        "saturationCurve": [
+          {
+            "x": 0,
+            "y": 76,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 123,
+            "inDx": 0,
+            "inDy": 0,
+            "outDx": 0,
+            "outDy": 0
+          }
+        ],
+        "grayLightnessCurve": [
+          {
+            "x": 0,
+            "y": 92,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 3,
+            "inDx": -5,
+            "inDy": 0,
+            "outDx": 5,
+            "outDy": 0
+          }
+        ],
+        "graySaturationCurve": [
+          {
+            "x": 0,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          },
+          {
+            "x": 100,
+            "y": 20,
+            "inDx": -30,
+            "inDy": 0,
+            "outDx": 30,
+            "outDy": 0
+          }
+        ],
+        "scaleCurves": {
+          "Surfaces": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 15,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 67,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 156,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 65,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ]
+          },
+          "Borders": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 25,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 73,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              },
+              {
+                "x": 100,
+                "y": 100,
+                "inDx": -30,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ]
+          },
+          "Text": {
+            "lightness": [
+              {
+                "x": 0,
+                "y": 129,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 25,
+                "y": 96,
+                "inDx": -14.781845559453089,
+                "inDy": 9.099491159608732,
+                "outDx": 23.09903042218575,
+                "outDy": -14.21943033275673
+              },
+              {
+                "x": 100,
+                "y": 64,
+                "inDx": -18.293423652648926,
+                "inDy": 0,
+                "outDx": 30,
+                "outDy": 0
+              }
+            ],
+            "saturation": [
+              {
+                "x": 0,
+                "y": 149,
+                "inDx": 0,
+                "inDy": 0,
+                "outDx": 0,
+                "outDy": 0
+              },
+              {
+                "x": 26,
+                "y": 81,
+                "inDx": -15.114526584781416,
+                "inDy": 24.757692026976258,
+                "outDx": 21.497894286580312,
+                "outDy": -35.2136894920381
+              },
+              {
+                "x": 100,
+                "y": 2,
+                "inDx": -22.165802922461467,
+                "inDy": 1.1743497848510742,
+                "outDx": 37.749916095522494,
+                "outDy": -2
+              }
+            ]
+          }
+        },
+        "curveOffset": {
+          "lightness": 0,
+          "saturation": 0
+        },
+        "overrides": {},
+        "snappedScales": [],
+        "anchorToBase": true
+      }
+    },
+    "cssVariables": {
+      "--gradient-1": "linear-gradient(90deg, var(--color-brand-500) 0%, var(--color-accent-500) 100%)",
+      "--gradient-2": "linear-gradient(135deg, var(--color-brand-500) 0%, var(--color-special-500) 100%)",
+      "--gradient-3": "linear-gradient(90deg, var(--color-success-500) 0%, var(--color-info-500) 100%)",
+      "--gradient-4": "linear-gradient(45deg, var(--color-danger-500) 0%, var(--color-warning-500) 100%)",
+      "--badge-trait-surface": "var(--surface-brand)",
+      "--badge-trait-text": "var(--text-brand)",
+      "--badge-trait-text-font-family": "var(--font-sans)",
+      "--badge-trait-text-font-size": "var(--font-size-sm)",
+      "--badge-trait-text-font-weight": "var(--font-weight-light)",
+      "--badge-trait-text-line-height": "var(--line-height-xs)",
+      "--badge-trait-border": "var(--border-brand-medium)",
+      "--badge-trait-border-width": "var(--border-width-1)",
+      "--badge-trait-radius": "var(--radius-full)",
+      "--badge-trait-padding": "var(--space-6)",
+      "--badge-trait-shadow": "transparent",
+      "--sectiondivider-padding": "var(--space-16)",
+      "--sectiondivider-title": "var(--text-primary)",
+      "--sectiondivider-title-font-family": "var(--font-display)",
+      "--sectiondivider-title-font-size": "var(--font-size-5xl)",
+      "--sectiondivider-title-font-weight": "var(--font-weight-normal)",
+      "--sectiondivider-title-line-height": "var(--line-height-xs)",
+      "--sectiondivider-title-border-width": "var(--border-width-4)",
+      "--sectiondivider-title-stroke-color": "var(--surface-canvas-lowest)",
+      "--sectiondivider-description": "var(--text-secondary)",
+      "--sectiondivider-description-font-family": "var(--font-sans)",
+      "--sectiondivider-description-font-size": "var(--font-size-md)",
+      "--sectiondivider-description-font-weight": "var(--font-weight-normal)",
+      "--sectiondivider-description-line-height": "var(--line-height-md)",
+      "--dialog-primary-default-surface": "var(--surface-neutral-high)",
+      "--dialog-primary-default-text": "var(--text-primary)",
+      "--dialog-primary-default-border": "var(--border-neutral-medium)",
+      "--dialog-primary-default-border-width": "var(--border-width-1)",
+      "--dialog-primary-default-radius": "var(--radius-md)",
+      "--dialog-primary-default-padding": "var(--space-8)",
+      "--dialog-primary-hover-surface": "var(--surface-neutral-higher)",
+      "--dialog-primary-hover-text": "var(--text-primary)",
+      "--dialog-primary-hover-border": "var(--border-neutral-strong)",
+      "--dialog-primary-hover-border-width": "var(--border-width-1)",
+      "--dialog-primary-hover-radius": "var(--radius-md)",
+      "--dialog-primary-hover-padding": "var(--space-8)",
+      "--dialog-secondary-default-text": "var(--text-primary)",
+      "--dialog-secondary-default-border": "var(--border-neutral-medium)",
+      "--dialog-secondary-default-border-width": "var(--border-width-1)",
+      "--dialog-secondary-default-radius": "var(--radius-md)",
+      "--dialog-secondary-default-padding": "var(--space-8)",
+      "--dialog-secondary-hover-surface": "var(--surface-neutral-lower)",
+      "--dialog-secondary-hover-text": "var(--text-primary)",
+      "--dialog-secondary-hover-border": "var(--border-neutral-strong)",
+      "--dialog-secondary-hover-border-width": "var(--border-width-1)",
+      "--dialog-secondary-hover-radius": "var(--radius-md)",
+      "--dialog-secondary-hover-padding": "var(--space-8)",
+      "--overlay-lowest": "rgba(20, 3, 0, 0.12)",
+      "--overlay-lower": "rgba(20, 3, 0, 0.25)",
+      "--overlay-low": "rgba(20, 3, 0, 0.38)",
+      "--overlay": "rgba(20, 3, 0, 0.51)",
+      "--overlay-high": "rgba(20, 3, 0, 0.64)",
+      "--overlay-higher": "rgba(20, 3, 0, 0.77)",
+      "--overlay-highest": "rgba(20, 3, 0, 0.9)",
+      "--hover-low": "rgba(255, 255, 255, 0.05)",
+      "--hover": "rgba(255, 255, 255, 0.1)",
+      "--hover-high": "rgba(255, 255, 255, 0.15)",
+      "--shadow-sm": "1px 1px 2px 0px hsla(237, 18%, 3%, 0.9)",
+      "--shadow-md": "3px 3px 6px 0px hsla(237, 18%, 3%, 0.9)",
+      "--shadow-lg": "5px 5px 9px 0px hsla(237, 18%, 3%, 0.9)",
+      "--shadow-xl": "6px 7px 13px 0px hsla(237, 18%, 3%, 0.9)",
+      "--shadow-2xl": "8px 9px 16px 0px hsla(237, 18%, 3%, 0.9)"
+    },
+    "fontSources": [
+      {
+        "id": "src_typekit_jes8oow",
+        "kind": "typekit",
+        "url": "https://use.typekit.net/jes8oow.css",
+        "label": "Adobe Typekit",
+        "families": [
+          {
+            "id": "src_typekit_jes8oow:fira-code",
+            "name": "fira-code",
+            "cssName": "\"fira-code\""
+          }
+        ]
+      },
+      {
+        "id": "src_manrope_local",
+        "kind": "google",
+        "label": "Google Fonts",
+        "families": [
+          {
+            "id": "src_manrope_local:manrope",
+            "name": "Manrope",
+            "cssName": "\"Manrope\"",
+            "weights": [
+              200,
+              300,
+              400,
+              500,
+              600,
+              700,
+              800
+            ]
+          }
+        ],
+        "url": "https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      },
+      {
+        "id": "src_google_arvo",
+        "kind": "google",
+        "url": "https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap",
+        "label": "Google Fonts",
+        "families": [
+          {
+            "id": "src_google_arvo:arvo",
+            "name": "Arvo",
+            "cssName": "\"Arvo\"",
+            "weights": [
+              400,
+              700
+            ]
+          }
+        ]
+      },
+      {
+        "id": "src_google_eck6qp6s",
+        "kind": "google",
+        "url": "https://fonts.googleapis.com/css2?family=GFS+Didot&display=swap",
+        "label": "Google Fonts",
+        "families": [
+          {
+            "id": "src_google_eck6qp6s:gfs-didot",
+            "name": "GFS Didot",
+            "cssName": "\"GFS Didot\"",
+            "weights": [
+              400
+            ]
+          }
+        ]
+      }
+    ],
+    "fontStacks": [
+      {
+        "variable": "--font-display",
+        "slots": [
+          {
+            "kind": "project",
+            "familyId": "src_google_arvo:arvo"
+          },
+          {
+            "kind": "generic",
+            "value": "serif"
+          }
+        ]
+      },
+      {
+        "variable": "--font-sans",
+        "slots": [
+          {
+            "kind": "project",
+            "familyId": "src_manrope_local:manrope"
+          },
+          {
+            "kind": "system",
+            "preset": "system-ui-sans"
+          },
+          {
+            "kind": "generic",
+            "value": "sans-serif"
+          }
+        ]
+      },
+      {
+        "variable": "--font-serif",
+        "slots": [
+          {
+            "kind": "project",
+            "familyId": "src_google_eck6qp6s:gfs-didot"
+          },
+          {
+            "kind": "generic",
+            "value": "serif"
+          }
+        ]
+      },
+      {
+        "variable": "--font-mono",
+        "slots": [
+          {
+            "kind": "project",
+            "familyId": "src_typekit_jes8oow:fira-code"
+          },
+          {
+            "kind": "system",
+            "preset": "system-ui-mono"
+          },
+          {
+            "kind": "generic",
+            "value": "monospace"
+          }
+        ]
+      }
+    ],
+    "schemaVersion": 2
+  },
+  "componentConfigs": {
+    "badge": {
+      "name": "my-badge",
+      "component": "badge",
+      "createdAt": "2026-05-20T00:57:45.740Z",
+      "updatedAt": "2026-05-20T09:19:02.250Z",
+      "aliases": {
+        "--badge-brand-surface": "--surface-brand",
+        "--badge-brand-text": "--text-brand",
+        "--badge-brand-border": "--border-brand",
+        "--badge-brand-text-font-family": "--font-sans",
+        "--badge-brand-text-font-size": "--font-size-md",
+        "--badge-brand-text-font-weight": "--font-weight-normal",
+        "--badge-brand-text-line-height": "--line-height-none",
+        "--badge-brand-border-width": "--border-width-1",
+        "--badge-brand-radius": "--radius-full",
+        "--badge-brand-padding": "--space-6",
+        "--badge-brand-shadow": "--shadow-none",
+        "--badge-brand-blur": "--blur-none",
+        "--badge-brand-icon-size": "--icon-size-sm",
+        "--badge-accent-surface": "--surface-accent",
+        "--badge-accent-text": "--text-accent",
+        "--badge-accent-border": "--border-accent",
+        "--badge-accent-text-font-family": "--font-sans",
+        "--badge-accent-text-font-size": "--font-size-md",
+        "--badge-accent-text-font-weight": "--font-weight-normal",
+        "--badge-accent-text-line-height": "--line-height-none",
+        "--badge-accent-border-width": "--border-width-1",
+        "--badge-accent-radius": "--radius-full",
+        "--badge-accent-padding": "--space-6",
+        "--badge-accent-shadow": "--shadow-none",
+        "--badge-accent-blur": "--blur-none",
+        "--badge-accent-icon-size": "--icon-size-sm",
+        "--badge-neutral-surface": "--surface-neutral",
+        "--badge-neutral-text": "--text-primary",
+        "--badge-neutral-border": "--border-neutral",
+        "--badge-neutral-text-font-family": "--font-sans",
+        "--badge-neutral-text-font-size": "--font-size-md",
+        "--badge-neutral-text-font-weight": "--font-weight-normal",
+        "--badge-neutral-text-line-height": "--line-height-none",
+        "--badge-neutral-border-width": "--border-width-1",
+        "--badge-neutral-radius": "--radius-full",
+        "--badge-neutral-padding": "--space-6",
+        "--badge-neutral-shadow": "--shadow-none",
+        "--badge-neutral-blur": "--blur-none",
+        "--badge-neutral-icon-size": "--icon-size-sm",
+        "--badge-alternate-surface": "--surface-alternate",
+        "--badge-alternate-text": "--text-alternate",
+        "--badge-alternate-border": "--border-alternate",
+        "--badge-alternate-text-font-family": "--font-sans",
+        "--badge-alternate-text-font-size": "--font-size-md",
+        "--badge-alternate-text-font-weight": "--font-weight-normal",
+        "--badge-alternate-text-line-height": "--line-height-none",
+        "--badge-alternate-border-width": "--border-width-1",
+        "--badge-alternate-radius": "--radius-full",
+        "--badge-alternate-padding": "--space-6",
+        "--badge-alternate-shadow": "--shadow-none",
+        "--badge-alternate-blur": "--blur-none",
+        "--badge-alternate-icon-size": "--icon-size-sm",
+        "--badge-canvas-surface": "--surface-canvas",
+        "--badge-canvas-text": "--text-canvas",
+        "--badge-canvas-border": "--border-canvas",
+        "--badge-canvas-text-font-family": "--font-sans",
+        "--badge-canvas-text-font-size": "--font-size-md",
+        "--badge-canvas-text-font-weight": "--font-weight-normal",
+        "--badge-canvas-text-line-height": "--line-height-none",
+        "--badge-canvas-border-width": "--border-width-1",
+        "--badge-canvas-radius": "--radius-full",
+        "--badge-canvas-padding": "--space-6",
+        "--badge-canvas-shadow": "--shadow-none",
+        "--badge-canvas-blur": "--blur-none",
+        "--badge-canvas-icon-size": "--icon-size-sm",
+        "--badge-special-surface": "--surface-special",
+        "--badge-special-text": "--text-special",
+        "--badge-special-border": "--border-special",
+        "--badge-special-text-font-family": "--font-sans",
+        "--badge-special-text-font-size": "--font-size-md",
+        "--badge-special-text-font-weight": "--font-weight-normal",
+        "--badge-special-text-line-height": "--line-height-none",
+        "--badge-special-border-width": "--border-width-1",
+        "--badge-special-radius": "--radius-full",
+        "--badge-special-padding": "--space-6",
+        "--badge-special-shadow": "--shadow-none",
+        "--badge-special-blur": "--blur-none",
+        "--badge-special-icon-size": "--icon-size-sm",
+        "--badge-success-surface": "--surface-success",
+        "--badge-success-text": "--text-success",
+        "--badge-success-border": "--border-success",
+        "--badge-success-text-font-family": "--font-sans",
+        "--badge-success-text-font-size": "--font-size-md",
+        "--badge-success-text-font-weight": "--font-weight-normal",
+        "--badge-success-text-line-height": "--line-height-none",
+        "--badge-success-border-width": "--border-width-1",
+        "--badge-success-radius": "--radius-full",
+        "--badge-success-padding": "--space-6",
+        "--badge-success-shadow": "--shadow-none",
+        "--badge-success-blur": "--blur-none",
+        "--badge-success-icon-size": "--icon-size-sm",
+        "--badge-warning-surface": "--surface-warning",
+        "--badge-warning-text": "--text-warning",
+        "--badge-warning-border": "--border-warning",
+        "--badge-warning-text-font-family": "--font-sans",
+        "--badge-warning-text-font-size": "--font-size-md",
+        "--badge-warning-text-font-weight": "--font-weight-normal",
+        "--badge-warning-text-line-height": "--line-height-none",
+        "--badge-warning-border-width": "--border-width-1",
+        "--badge-warning-radius": "--radius-full",
+        "--badge-warning-padding": "--space-6",
+        "--badge-warning-shadow": "--shadow-none",
+        "--badge-warning-blur": "--blur-none",
+        "--badge-warning-icon-size": "--icon-size-sm",
+        "--badge-danger-surface": "--surface-danger",
+        "--badge-danger-text": "--text-danger",
+        "--badge-danger-border": "--border-danger",
+        "--badge-danger-text-font-family": "--font-sans",
+        "--badge-danger-text-font-size": "--font-size-md",
+        "--badge-danger-text-font-weight": "--font-weight-normal",
+        "--badge-danger-text-line-height": "--line-height-none",
+        "--badge-danger-border-width": "--border-width-1",
+        "--badge-danger-radius": "--radius-full",
+        "--badge-danger-padding": "--space-6",
+        "--badge-danger-shadow": "--shadow-none",
+        "--badge-danger-blur": "--blur-none",
+        "--badge-danger-icon-size": "--icon-size-sm",
+        "--badge-info-surface": "--surface-info",
+        "--badge-info-text": "--text-info",
+        "--badge-info-border": "--border-info",
+        "--badge-info-text-font-family": "--font-sans",
+        "--badge-info-text-font-size": "--font-size-md",
+        "--badge-info-text-font-weight": "--font-weight-normal",
+        "--badge-info-text-line-height": "--line-height-none",
+        "--badge-info-border-width": "--border-width-1",
+        "--badge-info-radius": "--radius-full",
+        "--badge-info-padding": "--space-6",
+        "--badge-info-shadow": "--shadow-none",
+        "--badge-info-blur": "--blur-none",
+        "--badge-info-icon-size": "--icon-size-sm",
+        "--badge-accent-padding-top": "--space-6",
+        "--badge-neutral-padding-top": "--space-6",
+        "--badge-alternate-padding-top": "--space-6",
+        "--badge-canvas-padding-top": "--space-6",
+        "--badge-special-padding-top": "--space-6",
+        "--badge-success-padding-top": "--space-6",
+        "--badge-warning-padding-top": "--space-6",
+        "--badge-danger-padding-top": "--space-6",
+        "--badge-info-padding-top": "--space-6",
+        "--badge-accent-padding-right": "--space-10",
+        "--badge-neutral-padding-right": "--space-10",
+        "--badge-alternate-padding-right": "--space-10",
+        "--badge-canvas-padding-right": "--space-10",
+        "--badge-special-padding-right": "--space-10",
+        "--badge-success-padding-right": "--space-10",
+        "--badge-warning-padding-right": "--space-10",
+        "--badge-danger-padding-right": "--space-10",
+        "--badge-info-padding-right": "--space-10",
+        "--badge-accent-padding-bottom": "--space-6",
+        "--badge-neutral-padding-bottom": "--space-6",
+        "--badge-alternate-padding-bottom": "--space-6",
+        "--badge-canvas-padding-bottom": "--space-6",
+        "--badge-special-padding-bottom": "--space-6",
+        "--badge-success-padding-bottom": "--space-6",
+        "--badge-warning-padding-bottom": "--space-6",
+        "--badge-danger-padding-bottom": "--space-6",
+        "--badge-info-padding-bottom": "--space-6",
+        "--badge-accent-padding-left": "--space-10",
+        "--badge-neutral-padding-left": "--space-10",
+        "--badge-alternate-padding-left": "--space-10",
+        "--badge-canvas-padding-left": "--space-10",
+        "--badge-special-padding-left": "--space-10",
+        "--badge-success-padding-left": "--space-10",
+        "--badge-warning-padding-left": "--space-10",
+        "--badge-danger-padding-left": "--space-10",
+        "--badge-info-padding-left": "--space-10",
+        "--badge-brand-padding-top": "--space-6",
+        "--badge-brand-padding-right": "--space-10",
+        "--badge-brand-padding-bottom": "--space-6",
+        "--badge-brand-padding-left": "--space-10"
+      },
+      "config": {},
+      "schemaVersion": 38
+    },
+    "button": {
+      "name": "my-button",
+      "component": "button",
+      "createdAt": "2026-05-18T23:11:40.253Z",
+      "updatedAt": "2026-05-20T10:01:16.286Z",
+      "aliases": {
+        "--button-primary-surface": "--surface-brand-high",
+        "--button-primary-text": "--text-primary",
+        "--button-primary-text-font-family": "--font-sans",
+        "--button-primary-text-font-size": "--font-size-md",
+        "--button-primary-text-font-weight": "--font-weight-semibold",
+        "--button-primary-text-line-height": "--line-height-tighter",
+        "--button-primary-border": "--border-brand",
+        "--button-primary-border-width": "--border-width-1",
+        "--button-primary-radius": "--radius-xl",
+        "--button-primary-padding": "--space-8",
+        "--button-primary-hover-surface": "--surface-brand-higher",
+        "--button-primary-hover-text": "--text-primary",
+        "--button-primary-hover-border": "--border-brand-strong",
+        "--button-primary-disabled-surface": "--color-neutral-700",
+        "--button-primary-disabled-text": "--text-tertiary",
+        "--button-primary-disabled-border": "--border-neutral-faint",
+        "--button-primary-icon-size": "--icon-size-sm",
+        "--button-secondary-surface": "--surface-neutral-high",
+        "--button-secondary-text": "--text-primary",
+        "--button-secondary-text-font-family": "--font-sans",
+        "--button-secondary-text-font-size": "--font-size-md",
+        "--button-secondary-text-font-weight": "--font-weight-semibold",
+        "--button-secondary-text-line-height": "--line-height-tighter",
+        "--button-secondary-border": "--border-neutral",
+        "--button-secondary-border-width": "--border-width-1",
+        "--button-secondary-radius": "--radius-xl",
+        "--button-secondary-padding": "--space-8",
+        "--button-secondary-hover-surface": "--surface-neutral-higher",
+        "--button-secondary-hover-text": "--text-primary",
+        "--button-secondary-hover-border": "--border-neutral-strong",
+        "--button-secondary-disabled-surface": "--color-neutral-700",
+        "--button-secondary-disabled-text": "--text-tertiary",
+        "--button-secondary-disabled-border": "--border-neutral-faint",
+        "--button-secondary-icon-size": "--icon-size-sm",
+        "--button-outline-surface": "--color-transparent",
+        "--button-outline-text": "--text-primary",
+        "--button-outline-text-font-family": "--font-sans",
+        "--button-outline-text-font-size": "--font-size-md",
+        "--button-outline-text-font-weight": "--font-weight-semibold",
+        "--button-outline-text-line-height": "--line-height-tighter",
+        "--button-outline-border": "--border-neutral",
+        "--button-outline-border-width": "--border-width-1",
+        "--button-outline-radius": "--radius-xl",
+        "--button-outline-padding": "--space-8",
+        "--button-outline-hover-surface": "--surface-neutral-lower",
+        "--button-outline-hover-text": "--text-primary",
+        "--button-outline-hover-border": "--border-neutral-strong",
+        "--button-outline-active-surface": "--tint",
+        "--button-outline-disabled-surface": "--color-transparent",
+        "--button-outline-disabled-text": "--text-tertiary",
+        "--button-outline-disabled-border": "--border-neutral-faint",
+        "--button-outline-icon-size": "--icon-size-sm",
+        "--button-success-surface": "--surface-success-low",
+        "--button-success-text": "--text-success",
+        "--button-success-text-font-family": "--font-sans",
+        "--button-success-text-font-size": "--font-size-md",
+        "--button-success-text-font-weight": "--font-weight-semibold",
+        "--button-success-text-line-height": "--line-height-tighter",
+        "--button-success-border": "--border-success",
+        "--button-success-border-width": "--border-width-2",
+        "--button-success-radius": "--radius-xl",
+        "--button-success-padding": "--space-8",
+        "--button-success-hover-surface": "--surface-success-higher",
+        "--button-success-hover-text": "--text-primary",
+        "--button-success-hover-border": "--border-success-strong",
+        "--button-success-disabled-surface": "--color-neutral-700",
+        "--button-success-disabled-text": "--text-tertiary",
+        "--button-success-disabled-border": "--border-neutral-faint",
+        "--button-success-icon-size": "--icon-size-sm",
+        "--button-danger-surface": "--surface-danger-low",
+        "--button-danger-text": "--text-danger",
+        "--button-danger-text-font-family": "--font-sans",
+        "--button-danger-text-font-size": "--font-size-md",
+        "--button-danger-text-font-weight": "--font-weight-semibold",
+        "--button-danger-text-line-height": "--line-height-tighter",
+        "--button-danger-border": "--border-danger",
+        "--button-danger-border-width": "--border-width-2",
+        "--button-danger-radius": "--radius-xl",
+        "--button-danger-padding": "--space-8",
+        "--button-danger-hover-surface": "--surface-danger-high",
+        "--button-danger-hover-text": "--text-primary",
+        "--button-danger-hover-border": "--border-danger-medium",
+        "--button-danger-disabled-surface": "--color-neutral-700",
+        "--button-danger-disabled-text": "--text-tertiary",
+        "--button-danger-disabled-border": "--border-neutral-faint",
+        "--button-danger-icon-size": "--icon-size-sm",
+        "--button-warning-surface": "--surface-warning-low",
+        "--button-warning-text": "--text-warning",
+        "--button-warning-text-font-family": "--font-sans",
+        "--button-warning-text-font-size": "--font-size-md",
+        "--button-warning-text-font-weight": "--font-weight-semibold",
+        "--button-warning-text-line-height": "--line-height-tighter",
+        "--button-warning-border": "--border-warning",
+        "--button-warning-border-width": "--border-width-2",
+        "--button-warning-radius": "--radius-xl",
+        "--button-warning-padding": "--space-8",
+        "--button-warning-hover-surface": "--surface-warning-high",
+        "--button-warning-hover-text": "--text-primary",
+        "--button-warning-hover-border": "--border-warning-medium",
+        "--button-warning-disabled-surface": "--color-neutral-700",
+        "--button-warning-disabled-text": "--text-tertiary",
+        "--button-warning-disabled-border": "--border-neutral-faint",
+        "--button-warning-icon-size": "--icon-size-sm"
+      },
+      "config": {},
+      "schemaVersion": 38
+    },
+    "callout": {
+      "name": "default",
+      "component": "callout",
+      "createdAt": "2026-05-12T00:00:00.000Z",
+      "updatedAt": "2026-05-31T01:29:40.845Z",
+      "aliases": {
+        "--callout-info-surface": "--surface-info-lowest",
+        "--callout-info-border": "--border-info-medium",
+        "--callout-info-border-width": "--border-width-1",
+        "--callout-info-indicator-width": "--border-width-4",
+        "--callout-info-radius": "--radius-lg",
+        "--callout-info-padding": "--space-12",
+        "--callout-info-label": "--text-primary",
+        "--callout-info-label-font-family": "--font-sans",
+        "--callout-info-label-font-size": "--font-size-lg",
+        "--callout-info-label-font-weight": "--font-weight-bold",
+        "--callout-info-label-line-height": "--line-height-normal",
+        "--callout-info-text": "--text-info",
+        "--callout-info-text-font-family": "--font-sans",
+        "--callout-info-text-font-size": "--font-size-lg",
+        "--callout-info-text-font-weight": "--font-weight-normal",
+        "--callout-info-text-line-height": "--line-height-normal",
+        "--callout-success-surface": "--surface-success-lowest",
+        "--callout-success-border": "--border-success-subtle",
+        "--callout-success-border-width": "--border-width-1",
+        "--callout-success-indicator-width": "--border-width-4",
+        "--callout-success-radius": "--radius-lg",
+        "--callout-success-padding": "--space-12",
+        "--callout-success-label": "--text-primary",
+        "--callout-success-label-font-family": "--font-sans",
+        "--callout-success-label-font-size": "--font-size-lg",
+        "--callout-success-label-font-weight": "--font-weight-bold",
+        "--callout-success-label-line-height": "--line-height-normal",
+        "--callout-success-text": "--text-success",
+        "--callout-success-text-font-family": "--font-sans",
+        "--callout-success-text-font-size": "--font-size-lg",
+        "--callout-success-text-font-weight": "--font-weight-normal",
+        "--callout-success-text-line-height": "--line-height-normal",
+        "--callout-warning-surface": "--surface-warning-lowest",
+        "--callout-warning-border": "--border-warning-subtle",
+        "--callout-warning-border-width": "--border-width-1",
+        "--callout-warning-indicator-width": "--border-width-4",
+        "--callout-warning-radius": "--radius-lg",
+        "--callout-warning-padding": "--space-12",
+        "--callout-warning-label": "--text-primary",
+        "--callout-warning-label-font-family": "--font-sans",
+        "--callout-warning-label-font-size": "--font-size-lg",
+        "--callout-warning-label-font-weight": "--font-weight-bold",
+        "--callout-warning-label-line-height": "--line-height-normal",
+        "--callout-warning-text": "--text-warning",
+        "--callout-warning-text-font-family": "--font-sans",
+        "--callout-warning-text-font-size": "--font-size-lg",
+        "--callout-warning-text-font-weight": "--font-weight-normal",
+        "--callout-warning-text-line-height": "--line-height-normal",
+        "--callout-danger-surface": "--surface-danger-lowest",
+        "--callout-danger-border": "--border-danger-subtle",
+        "--callout-danger-border-width": "--border-width-1",
+        "--callout-danger-indicator-width": "--border-width-4",
+        "--callout-danger-radius": "--radius-lg",
+        "--callout-danger-padding": "--space-12",
+        "--callout-danger-label": "--text-primary",
+        "--callout-danger-label-font-family": "--font-sans",
+        "--callout-danger-label-font-size": "--font-size-lg",
+        "--callout-danger-label-font-weight": "--font-weight-bold",
+        "--callout-danger-label-line-height": "--line-height-normal",
+        "--callout-danger-text": "--text-danger",
+        "--callout-danger-text-font-family": "--font-sans",
+        "--callout-danger-text-font-size": "--font-size-lg",
+        "--callout-danger-text-font-weight": "--font-weight-normal",
+        "--callout-danger-text-line-height": "--line-height-normal"
+      },
+      "schemaVersion": 38
+    },
+    "card": {
+      "name": "my-card",
+      "component": "card",
+      "createdAt": "2026-05-18T23:16:38.560Z",
+      "updatedAt": "2026-05-20T13:04:19.411Z",
+      "aliases": {
+        "--card-default-surface": "color-mix(in srgb, var(--surface-neutral-lower) 70%, transparent)",
+        "--card-default-border": "--border-neutral",
+        "--card-default-border-width": "--border-width-1",
+        "--card-default-radius": "--radius-lg",
+        "--card-default-header-padding": "--space-16",
+        "--card-default-body-padding": "--space-16",
+        "--card-default-shadow": "--shadow-sm",
+        "--card-default-blur": "--blur-none",
+        "--card-default-header-surface": "color-mix(in srgb, var(--surface-neutral-lowest) 80%, transparent)",
+        "--card-default-title": "--text-primary",
+        "--card-default-title-font-family": "--font-sans",
+        "--card-default-title-font-size": "--font-size-lg",
+        "--card-default-title-font-weight": "--font-weight-normal",
+        "--card-default-title-line-height": "--line-height-tighter",
+        "--card-default-icon-size": "--icon-size-lg",
+        "--card-default-body": "--text-secondary",
+        "--card-default-body-font-family": "--font-sans",
+        "--card-default-body-font-size": "--font-size-md",
+        "--card-default-body-font-weight": "--font-weight-normal",
+        "--card-default-body-line-height": "--line-height-normal",
+        "--card-hover-border": "--border-neutral-strong",
+        "--card-hover-shadow": "--shadow-md",
+        "--card-default-header-padding-top": "--space-12",
+        "--card-default-header-padding-right": "--space-16",
+        "--card-default-header-padding-bottom": "--space-12",
+        "--card-default-header-padding-left": "--space-16",
+        "--card-default-body-padding-top": "--space-12",
+        "--card-default-body-padding-right": "--space-16",
+        "--card-default-body-padding-bottom": "--space-16",
+        "--card-default-body-padding-left": "--space-16"
+      },
+      "config": {},
+      "schemaVersion": 38
+    },
+    "codesnippet": {
+      "name": "default",
+      "component": "codesnippet",
+      "createdAt": "2026-05-27T22:34:31.619Z",
+      "updatedAt": "2026-06-04T22:26:56.265Z",
+      "aliases": {
+        "--codesnippet-surface": "color-mix(in srgb, var(--surface-neutral-lowest) 76%, transparent)",
+        "--codesnippet-border": "--border-neutral",
+        "--codesnippet-border-width": "--border-width-1",
+        "--codesnippet-radius": "--radius-md",
+        "--codesnippet-padding": "--space-16",
+        "--codesnippet-gap": "--space-16",
+        "--codesnippet-code-text": "--text-brand",
+        "--codesnippet-code-font-family": "--font-mono",
+        "--codesnippet-code-font-size": "--font-size-md",
+        "--codesnippet-code-font-weight": "--font-weight-normal",
+        "--codesnippet-code-line-height": "--line-height-normal",
+        "--codesnippet-icon": "--text-secondary",
+        "--codesnippet-icon-size": "--font-size-md",
+        "--codesnippet-hover-icon": "--text-primary",
+        "--codesnippet-scrollbar-border-width": "--border-width-6",
+        "--codesnippet-scrollbar-thumb": "--text-tertiary"
+      },
+      "schemaVersion": 38
+    },
+    "collapsiblesection": {
+      "name": "my-collapsible-section",
+      "component": "collapsiblesection",
+      "createdAt": "2026-05-23T11:14:43.442Z",
+      "updatedAt": "2026-05-23T11:26:02.815Z",
+      "aliases": {
+        "--collapsiblesection-chromeless-default-surface": "--color-transparent",
+        "--collapsiblesection-chromeless-default-padding": "--space-6",
+        "--collapsiblesection-chromeless-default-label": "--text-primary",
+        "--collapsiblesection-chromeless-default-label-font-family": "--font-sans",
+        "--collapsiblesection-chromeless-default-label-font-size": "--font-size-md",
+        "--collapsiblesection-chromeless-default-label-font-weight": "--font-weight-normal",
+        "--collapsiblesection-chromeless-default-label-line-height": "--line-height-normal",
+        "--collapsiblesection-chromeless-default-icon": "--text-muted",
+        "--collapsiblesection-chromeless-default-icon-size": "--icon-size-xs",
+        "--collapsiblesection-chromeless-hover-surface": "--color-transparent",
+        "--collapsiblesection-chromeless-hover-padding": "--space-6",
+        "--collapsiblesection-chromeless-hover-label": "--text-primary",
+        "--collapsiblesection-chromeless-hover-label-font-family": "--font-sans",
+        "--collapsiblesection-chromeless-hover-label-font-size": "--font-size-md",
+        "--collapsiblesection-chromeless-hover-label-font-weight": "--font-weight-normal",
+        "--collapsiblesection-chromeless-hover-label-line-height": "--line-height-normal",
+        "--collapsiblesection-chromeless-hover-icon": "--text-primary",
+        "--collapsiblesection-chromeless-hover-icon-size": "--icon-size-xs",
+        "--collapsiblesection-chromeless-open-padding": "--space-6",
+        "--collapsiblesection-hairline-default-surface": "--color-transparent",
+        "--collapsiblesection-hairline-default-hairline-color": "--border-neutral-faint",
+        "--collapsiblesection-hairline-default-hairline-width": "--border-width-1",
+        "--collapsiblesection-hairline-default-padding": "--space-6",
+        "--collapsiblesection-hairline-default-label": "--text-primary",
+        "--collapsiblesection-hairline-default-label-font-family": "--font-sans",
+        "--collapsiblesection-hairline-default-label-font-size": "--font-size-md",
+        "--collapsiblesection-hairline-default-label-font-weight": "--font-weight-normal",
+        "--collapsiblesection-hairline-default-label-line-height": "--line-height-normal",
+        "--collapsiblesection-hairline-default-icon": "--text-muted",
+        "--collapsiblesection-hairline-default-icon-size": "--icon-size-xs",
+        "--collapsiblesection-hairline-hover-surface": "--color-transparent",
+        "--collapsiblesection-hairline-hover-hairline-color": "--border-neutral",
+        "--collapsiblesection-hairline-hover-hairline-width": "--border-width-1",
+        "--collapsiblesection-hairline-hover-padding": "--space-6",
+        "--collapsiblesection-hairline-hover-label": "--text-primary",
+        "--collapsiblesection-hairline-hover-label-font-family": "--font-sans",
+        "--collapsiblesection-hairline-hover-label-font-size": "--font-size-md",
+        "--collapsiblesection-hairline-hover-label-font-weight": "--font-weight-normal",
+        "--collapsiblesection-hairline-hover-label-line-height": "--line-height-normal",
+        "--collapsiblesection-hairline-hover-icon": "--text-primary",
+        "--collapsiblesection-hairline-hover-icon-size": "--icon-size-xs",
+        "--collapsiblesection-hairline-open-padding": "--space-6",
+        "--collapsiblesection-container-frame-border": "--border-neutral-subtle",
+        "--collapsiblesection-container-frame-border-width": "--border-width-1",
+        "--collapsiblesection-container-frame-radius": "--radius-md",
+        "--collapsiblesection-container-default-surface": "--surface-neutral-low",
+        "--collapsiblesection-container-default-padding": "--space-6",
+        "--collapsiblesection-container-default-label": "--text-primary",
+        "--collapsiblesection-container-default-label-font-family": "--font-sans",
+        "--collapsiblesection-container-default-label-font-size": "--font-size-md",
+        "--collapsiblesection-container-default-label-font-weight": "--font-weight-normal",
+        "--collapsiblesection-container-default-label-line-height": "--line-height-normal",
+        "--collapsiblesection-container-default-icon": "--text-primary",
+        "--collapsiblesection-container-default-icon-size": "--icon-size-xs",
+        "--collapsiblesection-container-hover-surface": "--surface-neutral",
+        "--collapsiblesection-container-hover-padding": "--space-6",
+        "--collapsiblesection-container-hover-label": "--text-primary",
+        "--collapsiblesection-container-hover-label-font-family": "--font-sans",
+        "--collapsiblesection-container-hover-label-font-size": "--font-size-md",
+        "--collapsiblesection-container-hover-label-font-weight": "--font-weight-normal",
+        "--collapsiblesection-container-hover-label-line-height": "--line-height-normal",
+        "--collapsiblesection-container-hover-icon": "--text-primary",
+        "--collapsiblesection-container-hover-icon-size": "--icon-size-xs",
+        "--collapsiblesection-container-open-surface": "--surface-neutral-lowest",
+        "--collapsiblesection-container-open-padding": "--space-6",
+        "--collapsiblesection-chromeless-default-padding-top": "--space-6",
+        "--collapsiblesection-chromeless-hover-padding-top": "--space-6",
+        "--collapsiblesection-container-default-padding-top": "--space-6",
+        "--collapsiblesection-container-hover-padding-top": "--space-6",
+        "--collapsiblesection-chromeless-default-padding-right": "--space-6",
+        "--collapsiblesection-chromeless-hover-padding-right": "--space-6",
+        "--collapsiblesection-container-default-padding-right": "--space-6",
+        "--collapsiblesection-container-hover-padding-right": "--space-6",
+        "--collapsiblesection-chromeless-default-padding-bottom": "--space-6",
+        "--collapsiblesection-chromeless-hover-padding-bottom": "--space-6",
+        "--collapsiblesection-container-default-padding-bottom": "--space-6",
+        "--collapsiblesection-container-hover-padding-bottom": "--space-6",
+        "--collapsiblesection-chromeless-default-padding-left": "--space-6",
+        "--collapsiblesection-chromeless-hover-padding-left": "--space-6",
+        "--collapsiblesection-container-default-padding-left": "--space-6",
+        "--collapsiblesection-container-hover-padding-left": "--space-6",
+        "--collapsiblesection-hairline-open-padding-top": "--space-6",
+        "--collapsiblesection-hairline-open-padding-right": "--space-6",
+        "--collapsiblesection-hairline-open-padding-bottom": "--space-6",
+        "--collapsiblesection-hairline-open-padding-left": "--space-6",
+        "--collapsiblesection-chromeless-open-padding-top": "--space-6",
+        "--collapsiblesection-container-open-padding-top": "--space-10",
+        "--collapsiblesection-chromeless-open-padding-right": "--space-6",
+        "--collapsiblesection-container-open-padding-right": "--space-10",
+        "--collapsiblesection-chromeless-open-padding-bottom": "--space-6",
+        "--collapsiblesection-container-open-padding-bottom": "--space-10",
+        "--collapsiblesection-chromeless-open-padding-left": "--space-6",
+        "--collapsiblesection-container-open-padding-left": "--space-10",
+        "--collapsiblesection-hairline-default-padding-top": "--space-6",
+        "--collapsiblesection-hairline-hover-padding-top": "--space-6",
+        "--collapsiblesection-hairline-default-padding-right": "--space-6",
+        "--collapsiblesection-hairline-hover-padding-right": "--space-6",
+        "--collapsiblesection-hairline-default-padding-bottom": "--space-6",
+        "--collapsiblesection-hairline-hover-padding-bottom": "--space-6",
+        "--collapsiblesection-hairline-default-padding-left": "--space-6",
+        "--collapsiblesection-hairline-hover-padding-left": "--space-6"
+      },
+      "config": {},
+      "schemaVersion": 38
+    },
+    "cornerbadge": {
+      "name": "default",
+      "component": "cornerbadge",
+      "createdAt": "2026-05-12T15:31:06.313Z",
+      "updatedAt": "2026-06-04T22:26:56.265Z",
+      "aliases": {
+        "--cornerbadge-margin": "--space-0",
+        "--cornerbadge-outer-radius": "--radius-none",
+        "--cornerbadge-inner-radius": "--radius-none",
+        "--cornerbadge-h-axis-radius": "--radius-none",
+        "--cornerbadge-v-axis-radius": "--radius-none",
+        "--cornerbadge-padding": "--space-6",
+        "--cornerbadge-text-font-family": "--font-sans",
+        "--cornerbadge-text-font-size": "--font-size-sm",
+        "--cornerbadge-text-font-weight": "--font-weight-medium",
+        "--cornerbadge-text-line-height": "--line-height-none",
+        "--cornerbadge-brand-surface": "--surface-brand",
+        "--cornerbadge-brand-border": "--border-brand",
+        "--cornerbadge-brand-text": "--text-brand",
+        "--cornerbadge-accent-surface": "--surface-accent",
+        "--cornerbadge-accent-border": "--border-accent",
+        "--cornerbadge-accent-text": "--text-accent",
+        "--cornerbadge-neutral-surface": "--surface-neutral",
+        "--cornerbadge-neutral-border": "--border-neutral",
+        "--cornerbadge-neutral-text": "--text-primary",
+        "--cornerbadge-alternate-surface": "--surface-alternate",
+        "--cornerbadge-alternate-border": "--border-alternate",
+        "--cornerbadge-alternate-text": "--text-alternate",
+        "--cornerbadge-canvas-surface": "--surface-canvas",
+        "--cornerbadge-canvas-border": "--border-canvas",
+        "--cornerbadge-canvas-text": "--text-canvas",
+        "--cornerbadge-special-surface": "--surface-special",
+        "--cornerbadge-special-border": "--border-special",
+        "--cornerbadge-special-text": "--text-special",
+        "--cornerbadge-success-surface": "--surface-success",
+        "--cornerbadge-success-border": "--border-success",
+        "--cornerbadge-success-text": "--text-success",
+        "--cornerbadge-warning-surface": "--surface-warning",
+        "--cornerbadge-warning-border": "--border-warning",
+        "--cornerbadge-warning-text": "--text-warning",
+        "--cornerbadge-danger-surface": "--surface-danger",
+        "--cornerbadge-danger-border": "--border-danger",
+        "--cornerbadge-danger-text": "--text-danger",
+        "--cornerbadge-info-surface": "--surface-info",
+        "--cornerbadge-info-border": "--border-info",
+        "--cornerbadge-info-text": "--text-info"
+      },
+      "schemaVersion": 38
+    },
+    "detailnav": {
+      "name": "default",
+      "component": "detailnav",
+      "createdAt": "2026-04-18T02:43:11.329Z",
+      "updatedAt": "2026-04-28T00:29:29.991Z",
+      "aliases": {
+        "--detailnav-surface": "--page-bg"
+      },
+      "schemaVersion": 38
+    },
+    "dialog": {
+      "name": "default",
+      "component": "dialog",
+      "createdAt": "2026-05-10T20:05:24.719Z",
+      "updatedAt": "2026-05-18T15:58:43.830Z",
+      "aliases": {
+        "--dialog-surface": "--surface-neutral-lowest",
+        "--dialog-border": "--border-neutral-strong",
+        "--dialog-border-width": "--border-width-2",
+        "--dialog-radius": "--radius-lg",
+        "--dialog-shadow": "--shadow-2xl",
+        "--dialog-blur": "--blur-none",
+        "--dialog-header-surface": "--surface-neutral-lower",
+        "--dialog-header-hairline-color": "--border-neutral-subtle",
+        "--dialog-header-hairline-width": "--border-width-1",
+        "--dialog-header-padding": "--space-8",
+        "--dialog-title": "--text-primary",
+        "--dialog-title-font-family": "--font-sans",
+        "--dialog-title-font-size": "--font-size-2xl",
+        "--dialog-title-font-weight": "--font-weight-normal",
+        "--dialog-title-line-height": "--line-height-tighter",
+        "--dialog-close-icon": "--text-secondary",
+        "--dialog-close-icon-size": "--icon-size-xl",
+        "--dialog-body-padding": "--space-16",
+        "--dialog-body": "--text-secondary",
+        "--dialog-body-font-family": "--font-sans",
+        "--dialog-body-font-size": "--font-size-md",
+        "--dialog-body-font-weight": "--font-weight-normal",
+        "--dialog-body-line-height": "--line-height-normal",
+        "--dialog-footer-hairline-color": "--border-neutral-subtle",
+        "--dialog-footer-hairline-width": "--border-width-1",
+        "--dialog-footer-padding": "--space-16",
+        "--dialog-scrim-surface": "--scrim-high"
+      },
+      "schemaVersion": 38
+    },
+    "floatingtokentags": {
+      "name": "default",
+      "component": "floatingtokentags",
+      "createdAt": "2026-05-15T22:31:19.862Z",
+      "updatedAt": "2026-05-15T22:31:19.862Z",
+      "aliases": {},
+      "schemaVersion": 38
+    },
+    "image": {
+      "name": "default",
+      "component": "image",
+      "createdAt": "2026-04-26T00:00:00.000Z",
+      "updatedAt": "2026-06-04T22:26:56.266Z",
+      "aliases": {
+        "--image-default-radius": "--radius-2xl",
+        "--image-default-border": "--border-neutral",
+        "--image-default-border-width": "--border-width-1",
+        "--image-default-shadow": "--shadow-md",
+        "--image-zoom-scale": "--scale-sm"
+      },
+      "schemaVersion": 38
+    },
+    "imagelightbox": {
+      "name": "default",
+      "component": "imagelightbox",
+      "createdAt": "2026-05-27T22:34:31.619Z",
+      "updatedAt": "2026-05-31T01:29:40.847Z",
+      "aliases": {
+        "--imagelightbox-tile-radius": "--radius-2xl",
+        "--imagelightbox-tile-border": "--color-transparent",
+        "--imagelightbox-tile-border-width": "--border-width-0",
+        "--imagelightbox-tile-shadow": "--shadow-md",
+        "--imagelightbox-chrome-surface": "--surface-neutral-low",
+        "--imagelightbox-chrome-border": "--border-brand",
+        "--imagelightbox-chrome-border-width": "--border-width-1",
+        "--imagelightbox-chrome-radius": "--radius-full",
+        "--imagelightbox-chrome-icon": "--text-primary",
+        "--imagelightbox-chrome-hover-surface": "--surface-brand-high",
+        "--imagelightbox-scrim-surface": "color-mix(in srgb, var(--color-neutral-950) 76%, transparent)"
+      },
+      "schemaVersion": 38
+    },
+    "inlineeditactions": {
+      "name": "default",
+      "component": "inlineeditactions",
+      "createdAt": "2026-05-01T08:34:39.325Z",
+      "updatedAt": "2026-05-10T16:59:16.436Z",
+      "aliases": {
+        "--inlineeditactions-save-default-surface": "--surface-success-low",
+        "--inlineeditactions-save-default-text": "--text-success",
+        "--inlineeditactions-save-default-border": "--border-success",
+        "--inlineeditactions-save-default-border-width": "--border-width-0",
+        "--inlineeditactions-save-default-radius": "--radius-md",
+        "--inlineeditactions-save-default-padding": "--space-4",
+        "--inlineeditactions-save-default-icon-size": "--icon-size-md",
+        "--inlineeditactions-save-hover-surface": "--surface-success-high",
+        "--inlineeditactions-save-hover-text": "--text-success",
+        "--inlineeditactions-save-hover-border": "--border-success",
+        "--inlineeditactions-save-hover-border-width": "--border-width-0",
+        "--inlineeditactions-save-hover-radius": "--radius-md",
+        "--inlineeditactions-save-hover-padding": "--space-4",
+        "--inlineeditactions-save-hover-icon-size": "--icon-size-md",
+        "--inlineeditactions-cancel-default-surface": "--surface-danger-low",
+        "--inlineeditactions-cancel-default-text": "--text-danger",
+        "--inlineeditactions-cancel-default-border": "--border-danger",
+        "--inlineeditactions-cancel-default-border-width": "--border-width-0",
+        "--inlineeditactions-cancel-default-radius": "--radius-md",
+        "--inlineeditactions-cancel-default-padding": "--space-4",
+        "--inlineeditactions-cancel-default-icon-size": "--icon-size-md",
+        "--inlineeditactions-cancel-hover-surface": "--surface-danger-high",
+        "--inlineeditactions-cancel-hover-text": "--text-danger",
+        "--inlineeditactions-cancel-hover-border": "--border-danger",
+        "--inlineeditactions-cancel-hover-border-width": "--border-width-0",
+        "--inlineeditactions-cancel-hover-radius": "--radius-md",
+        "--inlineeditactions-cancel-hover-padding": "--space-4",
+        "--inlineeditactions-cancel-hover-icon-size": "--icon-size-md"
+      },
+      "schemaVersion": 38
+    },
+    "input": {
+      "name": "default",
+      "component": "input",
+      "createdAt": "2026-05-23T00:00:00.000Z",
+      "updatedAt": "2026-05-28T01:21:50.722Z",
+      "aliases": {
+        "--input-radius": "--radius-md",
+        "--input-padding": "--space-8",
+        "--input-border-width": "--border-width-1",
+        "--input-gap": "--space-6",
+        "--input-default-surface": "--surface-neutral-lower",
+        "--input-default-border": "--border-neutral",
+        "--input-default-text": "--text-primary",
+        "--input-default-text-font-family": "--font-sans",
+        "--input-default-text-font-size": "--font-size-sm",
+        "--input-default-text-font-weight": "--font-weight-normal",
+        "--input-default-text-line-height": "--line-height-tighter",
+        "--input-default-icon": "--text-tertiary",
+        "--input-default-icon-size": "--icon-size-sm",
+        "--input-default-placeholder": "--text-tertiary",
+        "--input-focused-surface": "--surface-neutral-lower",
+        "--input-focused-border": "--border-brand",
+        "--input-focused-border-width": "--border-width-2",
+        "--input-focused-text": "--text-primary",
+        "--input-focused-text-font-family": "--font-sans",
+        "--input-focused-text-font-size": "--font-size-sm",
+        "--input-focused-text-font-weight": "--font-weight-normal",
+        "--input-focused-text-line-height": "--line-height-tighter",
+        "--input-focused-icon": "--text-secondary",
+        "--input-focused-icon-size": "--icon-size-sm",
+        "--input-disabled-surface": "--surface-neutral",
+        "--input-disabled-border": "--border-neutral-faint",
+        "--input-disabled-text": "--text-tertiary",
+        "--input-disabled-text-font-family": "--font-sans",
+        "--input-disabled-text-font-size": "--font-size-sm",
+        "--input-disabled-text-font-weight": "--font-weight-normal",
+        "--input-disabled-text-line-height": "--line-height-tighter",
+        "--input-disabled-icon": "--text-tertiary",
+        "--input-disabled-icon-size": "--icon-size-sm",
+        "--input-label": "--text-secondary",
+        "--input-label-font-family": "--font-sans",
+        "--input-label-font-size": "--font-size-sm",
+        "--input-label-font-weight": "--font-weight-semibold",
+        "--input-label-line-height": "--line-height-tighter",
+        "--input-hint": "--text-tertiary",
+        "--input-hint-font-family": "--font-sans",
+        "--input-hint-font-size": "--font-size-xs",
+        "--input-hint-font-weight": "--font-weight-normal",
+        "--input-hint-line-height": "--line-height-tighter",
+        "--input-error-border": "--border-danger",
+        "--input-error-border-width": "--border-width-2",
+        "--input-error": "--text-danger",
+        "--input-error-font-family": "--font-sans",
+        "--input-error-font-size": "--font-size-xs",
+        "--input-error-font-weight": "--font-weight-medium",
+        "--input-error-line-height": "--line-height-tighter"
+      },
+      "schemaVersion": 38
+    },
+    "menuselect": {
+      "name": "default",
+      "component": "menuselect",
+      "createdAt": "2026-05-16T00:00:00.000Z",
+      "updatedAt": "2026-06-04T22:26:56.266Z",
+      "aliases": {
+        "--menuselect-menu-surface": "color-mix(in srgb, var(--surface-neutral-lower) 85%, transparent)",
+        "--menuselect-menu-border": "--border-neutral-medium",
+        "--menuselect-menu-border-width": "--border-width-1",
+        "--menuselect-menu-radius": "--radius-md",
+        "--menuselect-menu-padding": "--space-4",
+        "--menuselect-menu-gap": "--space-2",
+        "--menuselect-menu-shadow": "--shadow-md",
+        "--menuselect-item-radius": "--radius-sm",
+        "--menuselect-item-padding": "--space-8",
+        "--menuselect-default-surface": "--color-transparent",
+        "--menuselect-default-text": "--text-secondary",
+        "--menuselect-default-text-font-family": "--font-sans",
+        "--menuselect-default-text-font-size": "--font-size-sm",
+        "--menuselect-default-text-font-weight": "--font-weight-normal",
+        "--menuselect-default-text-line-height": "--line-height-tighter",
+        "--menuselect-default-icon": "--text-tertiary",
+        "--menuselect-default-icon-size": "--icon-size-sm",
+        "--menuselect-hover-surface": "--surface-neutral-higher",
+        "--menuselect-hover-text": "--text-primary",
+        "--menuselect-hover-text-font-family": "--font-sans",
+        "--menuselect-hover-text-font-size": "--font-size-sm",
+        "--menuselect-hover-text-font-weight": "--font-weight-normal",
+        "--menuselect-hover-text-line-height": "--line-height-tighter",
+        "--menuselect-hover-icon": "--text-primary",
+        "--menuselect-hover-icon-size": "--icon-size-sm",
+        "--menuselect-selected-surface": "--surface-brand-low",
+        "--menuselect-selected-text": "--text-primary",
+        "--menuselect-selected-text-font-family": "--font-sans",
+        "--menuselect-selected-text-font-size": "--font-size-sm",
+        "--menuselect-selected-text-font-weight": "--font-weight-semibold",
+        "--menuselect-selected-text-line-height": "--line-height-tighter",
+        "--menuselect-selected-icon": "--text-brand",
+        "--menuselect-selected-icon-size": "--icon-size-sm",
+        "--menuselect-selected-indicator": "--text-brand",
+        "--menuselect-disabled-surface": "--color-transparent",
+        "--menuselect-disabled-text": "--text-tertiary",
+        "--menuselect-disabled-text-font-family": "--font-sans",
+        "--menuselect-disabled-text-font-size": "--font-size-sm",
+        "--menuselect-disabled-text-font-weight": "--font-weight-normal",
+        "--menuselect-disabled-text-line-height": "--line-height-tighter",
+        "--menuselect-disabled-icon": "--text-tertiary",
+        "--menuselect-disabled-icon-size": "--icon-size-sm"
+      },
+      "schemaVersion": 38
+    },
+    "notification": {
+      "name": "default",
+      "component": "notification",
+      "createdAt": "2026-04-18T02:43:11.330Z",
+      "updatedAt": "2026-06-04T22:26:56.267Z",
+      "aliases": {
+        "--notification-info-surface": "--surface-info",
+        "--notification-info-action-surface": "--surface-neutral-lowest",
+        "--notification-info-border": "--border-info",
+        "--notification-info-border-width": "--border-width-1",
+        "--notification-info-radius": "--radius-md",
+        "--notification-info-padding": "--space-12",
+        "--notification-info-icon": "--text-info",
+        "--notification-info-icon-size": "--icon-size-md",
+        "--notification-info-title": "--text-info",
+        "--notification-info-title-font-family": "--font-sans",
+        "--notification-info-title-font-size": "--font-size-lg",
+        "--notification-info-title-font-weight": "--font-weight-bold",
+        "--notification-info-title-line-height": "--line-height-tighter",
+        "--notification-info-text": "--text-primary",
+        "--notification-info-text-font-family": "--font-sans",
+        "--notification-info-text-font-size": "--font-size-md",
+        "--notification-info-text-font-weight": "--font-weight-normal",
+        "--notification-info-text-line-height": "--line-height-normal",
+        "--notification-success-surface": "--surface-success",
+        "--notification-success-action-surface": "--surface-neutral-lowest",
+        "--notification-success-border": "--border-success",
+        "--notification-success-border-width": "--border-width-1",
+        "--notification-success-radius": "--radius-md",
+        "--notification-success-padding": "--space-12",
+        "--notification-success-icon": "--text-success",
+        "--notification-success-icon-size": "--icon-size-md",
+        "--notification-success-title": "--text-success",
+        "--notification-success-title-font-family": "--font-sans",
+        "--notification-success-title-font-size": "--font-size-lg",
+        "--notification-success-title-font-weight": "--font-weight-bold",
+        "--notification-success-title-line-height": "--line-height-tighter",
+        "--notification-success-text": "--text-primary",
+        "--notification-success-text-font-family": "--font-sans",
+        "--notification-success-text-font-size": "--font-size-md",
+        "--notification-success-text-font-weight": "--font-weight-normal",
+        "--notification-success-text-line-height": "--line-height-normal",
+        "--notification-warning-surface": "--surface-warning",
+        "--notification-warning-action-surface": "--surface-neutral-lowest",
+        "--notification-warning-border": "--border-warning",
+        "--notification-warning-border-width": "--border-width-1",
+        "--notification-warning-radius": "--radius-md",
+        "--notification-warning-padding": "--space-12",
+        "--notification-warning-icon": "--text-warning",
+        "--notification-warning-icon-size": "--icon-size-md",
+        "--notification-warning-title": "--text-warning",
+        "--notification-warning-title-font-family": "--font-sans",
+        "--notification-warning-title-font-size": "--font-size-lg",
+        "--notification-warning-title-font-weight": "--font-weight-bold",
+        "--notification-warning-title-line-height": "--line-height-tighter",
+        "--notification-warning-text": "--text-primary",
+        "--notification-warning-text-font-family": "--font-sans",
+        "--notification-warning-text-font-size": "--font-size-md",
+        "--notification-warning-text-font-weight": "--font-weight-normal",
+        "--notification-warning-text-line-height": "--line-height-normal",
+        "--notification-danger-surface": "--surface-danger",
+        "--notification-danger-action-surface": "--surface-neutral-lowest",
+        "--notification-danger-border": "--border-danger",
+        "--notification-danger-border-width": "--border-width-1",
+        "--notification-danger-radius": "--radius-md",
+        "--notification-danger-padding": "--space-12",
+        "--notification-danger-icon": "--text-danger",
+        "--notification-danger-icon-size": "--icon-size-md",
+        "--notification-danger-title": "--text-danger",
+        "--notification-danger-title-font-family": "--font-sans",
+        "--notification-danger-title-font-size": "--font-size-lg",
+        "--notification-danger-title-font-weight": "--font-weight-bold",
+        "--notification-danger-title-line-height": "--line-height-tighter",
+        "--notification-danger-text": "--text-primary",
+        "--notification-danger-text-font-family": "--font-sans",
+        "--notification-danger-text-font-size": "--font-size-md",
+        "--notification-danger-text-font-weight": "--font-weight-normal",
+        "--notification-danger-text-line-height": "--line-height-normal"
+      },
+      "schemaVersion": 38
+    },
+    "panel": {
+      "name": "default",
+      "component": "panel",
+      "createdAt": "2026-06-04T22:26:56.267Z",
+      "updatedAt": "2026-06-04T22:26:56.267Z",
+      "aliases": {
+        "--panel-frame-border": "--border-neutral",
+        "--panel-frame-border-width": "--border-width-1",
+        "--panel-frame-radius": "--radius-2xl",
+        "--panel-stage-padding": "--space-16",
+        "--panel-stage-inline-padding": "--space-16",
+        "--panel-stage-gap": "--space-16"
+      },
+      "schemaVersion": 38
+    },
+    "progressbar": {
+      "name": "my-progress-bar",
+      "component": "progressbar",
+      "createdAt": "2026-05-20T01:04:54.418Z",
+      "updatedAt": "2026-05-27T23:50:09.009Z",
+      "aliases": {
+        "--progressbar-track-surface": "color-mix(in srgb, var(--surface-neutral-lowest) 80%, transparent)",
+        "--progressbar-track-border": "--border-neutral",
+        "--progressbar-track-border-width": "--border-width-1",
+        "--progressbar-track-height": "--space-20",
+        "--progressbar-radius": "--radius-full",
+        "--progressbar-fill": "linear-gradient(225deg, var(--color-brand-500) 0%, var(--color-accent-500) 100%)",
+        "--progressbar-label": "--text-secondary",
+        "--progressbar-label-font-family": "--font-sans",
+        "--progressbar-label-font-size": "--font-size-sm",
+        "--progressbar-label-font-weight": "--font-weight-light",
+        "--progressbar-label-line-height": "--line-height-relaxed",
+        "--progressbar-value": "--text-tertiary",
+        "--progressbar-value-font-family": "--font-mono",
+        "--progressbar-value-font-size": "--font-size-xs",
+        "--progressbar-value-font-weight": "--font-weight-light",
+        "--progressbar-value-line-height": "--line-height-normal"
+      },
+      "config": {},
+      "schemaVersion": 38
+    },
+    "radiobutton": {
+      "name": "default",
+      "component": "radiobutton",
+      "createdAt": "2026-05-10T20:44:44.372Z",
+      "updatedAt": "2026-05-17T14:23:21.109Z",
+      "aliases": {
+        "--radiobutton-default-dot-border-color": "--border-neutral",
+        "--radiobutton-default-dot-border-width": "--border-width-2",
+        "--radiobutton-default-dot-fill": "--text-secondary",
+        "--radiobutton-default-dot-size": "--dot-size-0",
+        "--radiobutton-default-label": "--text-primary",
+        "--radiobutton-default-label-font-family": "--font-sans",
+        "--radiobutton-default-label-font-size": "--font-size-md",
+        "--radiobutton-default-label-font-weight": "--font-weight-semibold",
+        "--radiobutton-default-label-line-height": "--line-height-none",
+        "--radiobutton-hover-dot-border-color": "--border-neutral",
+        "--radiobutton-hover-dot-border-width": "--border-width-2",
+        "--radiobutton-hover-dot-fill": "--text-secondary",
+        "--radiobutton-hover-dot-size": "--dot-size-50",
+        "--radiobutton-hover-label": "--text-primary",
+        "--radiobutton-hover-label-font-family": "--font-sans",
+        "--radiobutton-hover-label-font-size": "--font-size-md",
+        "--radiobutton-hover-label-font-weight": "--font-weight-semibold",
+        "--radiobutton-hover-label-line-height": "--line-height-none",
+        "--radiobutton-selected-dot-border-color": "--border-neutral",
+        "--radiobutton-selected-dot-border-width": "--border-width-2",
+        "--radiobutton-selected-dot-fill": "--text-secondary",
+        "--radiobutton-selected-dot-size": "--dot-size-50",
+        "--radiobutton-selected-label": "--text-primary",
+        "--radiobutton-selected-label-font-family": "--font-sans",
+        "--radiobutton-selected-label-font-size": "--font-size-md",
+        "--radiobutton-selected-label-font-weight": "--font-weight-semibold",
+        "--radiobutton-selected-label-line-height": "--line-height-none"
+      },
+      "schemaVersion": 38
+    },
+    "sectiondivider": {
+      "name": "my-section-divider",
+      "component": "sectiondivider",
+      "createdAt": "2026-05-19T12:01:57.271Z",
+      "updatedAt": "2026-05-22T21:20:59.253Z",
+      "aliases": {
+        "--sectiondivider-lg-padding": "--space-4",
+        "--sectiondivider-md-padding": "--space-4",
+        "--sectiondivider-sm-padding": "--space-4",
+        "--sectiondivider-lg-title": "--text-primary",
+        "--sectiondivider-md-title": "--text-primary",
+        "--sectiondivider-sm-title": "--text-primary",
+        "--sectiondivider-lg-title-font-family": "--font-display",
+        "--sectiondivider-md-title-font-family": "--font-display",
+        "--sectiondivider-sm-title-font-family": "--font-display",
+        "--sectiondivider-lg-title-font-size": "--font-size-5xl",
+        "--sectiondivider-md-title-font-size": "--font-size-4xl",
+        "--sectiondivider-sm-title-font-size": "--font-size-2xl",
+        "--sectiondivider-lg-title-font-weight": "--font-weight-bold",
+        "--sectiondivider-md-title-font-weight": "--font-weight-bold",
+        "--sectiondivider-sm-title-font-weight": "--font-weight-bold",
+        "--sectiondivider-lg-title-line-height": "--line-height-normal",
+        "--sectiondivider-md-title-line-height": "--line-height-normal",
+        "--sectiondivider-sm-title-line-height": "--line-height-normal",
+        "--sectiondivider-lg-title-letter-padding": "--letter-spacing-normal",
+        "--sectiondivider-md-title-letter-padding": "--letter-spacing-normal",
+        "--sectiondivider-sm-title-letter-padding": "--letter-spacing-normal",
+        "--sectiondivider-lg-description": "--text-alternate",
+        "--sectiondivider-md-description": "--text-secondary",
+        "--sectiondivider-sm-description": "--text-secondary",
+        "--sectiondivider-lg-description-font-family": "--font-sans",
+        "--sectiondivider-md-description-font-family": "--font-sans",
+        "--sectiondivider-sm-description-font-family": "--font-sans",
+        "--sectiondivider-lg-description-font-size": "--font-size-lg",
+        "--sectiondivider-md-description-font-size": "--font-size-lg",
+        "--sectiondivider-sm-description-font-size": "--font-size-5xl",
+        "--sectiondivider-lg-description-font-weight": "--font-weight-medium",
+        "--sectiondivider-md-description-font-weight": "--font-weight-medium",
+        "--sectiondivider-sm-description-font-weight": "--font-weight-medium",
+        "--sectiondivider-lg-description-line-height": "--line-height-normal",
+        "--sectiondivider-md-description-line-height": "--line-height-normal",
+        "--sectiondivider-sm-description-line-height": "--line-height-normal",
+        "--sectiondivider-lg-radius": "--radius-lg",
+        "--sectiondivider-md-radius": "--radius-lg",
+        "--sectiondivider-sm-radius": "--radius-lg",
+        "--sectiondivider-lg-border": "transparent",
+        "--sectiondivider-md-border": "transparent",
+        "--sectiondivider-sm-border": "transparent",
+        "--sectiondivider-lg-border-width": "--border-width-1",
+        "--sectiondivider-md-border-width": "--border-width-1",
+        "--sectiondivider-sm-border-width": "--border-width-1",
+        "--sectiondivider-lg-shadow": "--shadow-none",
+        "--sectiondivider-md-shadow": "--shadow-none",
+        "--sectiondivider-sm-shadow": "--shadow-none",
+        "--sectiondivider-sm-hairline-color": "--border-brand-medium",
+        "--sectiondivider-lg-hairline-color": "--border-brand-medium",
+        "--sectiondivider-md-hairline-color": "--border-brand-medium",
+        "--sectiondivider-lg-padding-top": "--space-8",
+        "--sectiondivider-md-padding-top": "--space-8",
+        "--sectiondivider-sm-padding-top": "--space-8",
+        "--sectiondivider-lg-padding-right": "--space-4",
+        "--sectiondivider-md-padding-right": "--space-4",
+        "--sectiondivider-sm-padding-right": "--space-4",
+        "--sectiondivider-lg-padding-bottom": "--space-8",
+        "--sectiondivider-md-padding-bottom": "--space-8",
+        "--sectiondivider-sm-padding-bottom": "--space-8",
+        "--sectiondivider-lg-padding-left": "--space-0",
+        "--sectiondivider-md-padding-left": "--space-0",
+        "--sectiondivider-sm-padding-left": "--space-0",
+        "--sectiondivider-lg-description-padding": "--space-0",
+        "--sectiondivider-md-description-padding": "--space-0",
+        "--sectiondivider-sm-description-padding": "--space-0",
+        "--sectiondivider-lg-description-padding-top": "--space-0",
+        "--sectiondivider-md-description-padding-top": "--space-0",
+        "--sectiondivider-sm-description-padding-top": "--space-0",
+        "--sectiondivider-lg-description-padding-right": "--space-0",
+        "--sectiondivider-md-description-padding-right": "--space-0",
+        "--sectiondivider-sm-description-padding-right": "--space-0",
+        "--sectiondivider-lg-description-padding-bottom": "--space-10",
+        "--sectiondivider-md-description-padding-bottom": "--space-10",
+        "--sectiondivider-sm-description-padding-bottom": "--space-10",
+        "--sectiondivider-lg-description-padding-left": "--space-0",
+        "--sectiondivider-md-description-padding-left": "--space-0",
+        "--sectiondivider-sm-description-padding-left": "--space-0",
+        "--sectiondivider-lg-eyebrow": "--text-brand",
+        "--sectiondivider-lg-align": "start",
+        "--sectiondivider-sm-align": "start",
+        "--sectiondivider-md-align": "start",
+        "--sectiondivider-lg-eyebrow-display": "block",
+        "--sectiondivider-lg-description-display": "flex",
+        "--sectiondivider-lg-hairline": "below-description",
+        "--sectiondivider-lg-eyebrow-text-transform": "none",
+        "--sectiondivider-md-description-display": "none",
+        "--sectiondivider-sm-description-display": "none",
+        "--sectiondivider-sm-hairline": "below-label",
+        "--sectiondivider-md-hairline": "below-label",
+        "--sectiondivider-lg-title-padding": "--space-2",
+        "--sectiondivider-md-title-padding": "--space-2",
+        "--sectiondivider-sm-title-padding": "--space-2",
+        "--sectiondivider-lg-title-padding-top": "--space-2",
+        "--sectiondivider-md-title-padding-top": "--space-2",
+        "--sectiondivider-sm-title-padding-top": "--space-2",
+        "--sectiondivider-lg-title-padding-right": "--space-2",
+        "--sectiondivider-md-title-padding-right": "--space-2",
+        "--sectiondivider-sm-title-padding-right": "--space-2",
+        "--sectiondivider-lg-title-padding-bottom": "--space-2",
+        "--sectiondivider-md-title-padding-bottom": "--space-2",
+        "--sectiondivider-sm-title-padding-bottom": "--space-2",
+        "--sectiondivider-lg-title-padding-left": "--space-2",
+        "--sectiondivider-md-title-padding-left": "--space-0",
+        "--sectiondivider-sm-title-padding-left": "--space-2",
+        "--sectiondivider-lg-surface": {
+          "kind": "gradient",
+          "value": {
+            "type": "none",
+            "angle": 120,
+            "stops": [
+              {
+                "position": 0,
+                "color": "--surface-canvas-higher",
+                "opacity": 100
+              },
+              {
+                "position": 50,
+                "color": "--surface-canvas",
+                "opacity": 75
+              },
+              {
+                "position": 100,
+                "color": "--surface-canvas-lower",
+                "opacity": 50
+              }
+            ]
+          }
+        },
+        "--sectiondivider-md-surface": {
+          "kind": "gradient",
+          "value": {
+            "type": "none",
+            "angle": 99,
+            "stops": [
+              {
+                "position": 0.8,
+                "color": "--surface-accent-highest",
+                "opacity": 69
+              },
+              {
+                "position": 49.7,
+                "color": "--surface-accent",
+                "opacity": 73
+              },
+              {
+                "position": 100,
+                "color": "--surface-accent-lower",
+                "opacity": 63
+              }
+            ]
+          }
+        },
+        "--sectiondivider-sm-surface": {
+          "kind": "gradient",
+          "value": {
+            "type": "none",
+            "angle": 135,
+            "stops": [
+              {
+                "position": 0,
+                "color": "--surface-canvas-highest"
+              },
+              {
+                "position": 50,
+                "color": "--surface-canvas-higher"
+              },
+              {
+                "position": 100,
+                "color": "--surface-canvas"
+              }
+            ]
+          }
+        }
+      },
+      "config": {
+        "--sectiondivider-md-color-family": "accent"
+      },
+      "schemaVersion": 38
+    },
+    "segmentedcontrol": {
+      "name": "my-segmented-control",
+      "component": "segmentedcontrol",
+      "createdAt": "2026-05-24T15:17:42.757Z",
+      "updatedAt": "2026-05-28T00:00:15.232Z",
+      "aliases": {
+        "--segmentedcontrol-bar-surface": "--surface-neutral-lower",
+        "--segmentedcontrol-bar-border": "--border-neutral",
+        "--segmentedcontrol-bar-border-width": "--border-width-1",
+        "--segmentedcontrol-bar-radius": "--radius-md",
+        "--segmentedcontrol-bar-padding": "--space-6",
+        "--segmentedcontrol-bar-gap": "--space-2",
+        "--segmentedcontrol-hairline-color": "--border-neutral",
+        "--segmentedcontrol-hairline-width": "--border-width-0",
+        "--segmentedcontrol-option-text": "--text-secondary",
+        "--segmentedcontrol-option-text-font-family": "--font-sans",
+        "--segmentedcontrol-option-text-font-size": "--font-size-xs",
+        "--segmentedcontrol-option-text-font-weight": "--font-weight-semibold",
+        "--segmentedcontrol-option-text-line-height": "--line-height-none",
+        "--segmentedcontrol-option-icon": "--text-secondary",
+        "--segmentedcontrol-option-icon-size": "--icon-size-md",
+        "--segmentedcontrol-option-hover-surface": "--surface-neutral-higher",
+        "--segmentedcontrol-option-hover-text": "--text-primary",
+        "--segmentedcontrol-option-hover-text-font-family": "--font-sans",
+        "--segmentedcontrol-option-hover-text-font-size": "--font-size-xs",
+        "--segmentedcontrol-option-hover-text-font-weight": "--font-weight-semibold",
+        "--segmentedcontrol-option-hover-text-line-height": "--line-height-none",
+        "--segmentedcontrol-option-hover-icon": "--text-secondary",
+        "--segmentedcontrol-selected-surface": "--surface-brand-low",
+        "--segmentedcontrol-selected-text": "--text-primary",
+        "--segmentedcontrol-selected-text-font-family": "--font-sans",
+        "--segmentedcontrol-selected-text-font-size": "--font-size-xs",
+        "--segmentedcontrol-selected-text-font-weight": "--font-weight-semibold",
+        "--segmentedcontrol-selected-text-line-height": "--line-height-none",
+        "--segmentedcontrol-selected-icon": "--text-secondary",
+        "--segmentedcontrol-selected-border": "--border-brand",
+        "--segmentedcontrol-selected-border-width": "--border-width-1",
+        "--segmentedcontrol-selected-radius": "--radius-none",
+        "--segmentedcontrol-disabled-surface": "transparent",
+        "--segmentedcontrol-disabled-text": "--text-tertiary",
+        "--segmentedcontrol-disabled-text-font-family": "--font-sans",
+        "--segmentedcontrol-disabled-text-font-size": "--font-size-xs",
+        "--segmentedcontrol-disabled-text-font-weight": "--font-weight-semibold",
+        "--segmentedcontrol-disabled-text-line-height": "--line-height-none",
+        "--segmentedcontrol-disabled-icon": "--text-tertiary",
+        "--segmentedcontrol-hairline-inset": "--space-0",
+        "--segmentedcontrol-option-small-padding": "--space-8",
+        "--segmentedcontrol-option-small-padding-top": "--space-4",
+        "--segmentedcontrol-option-small-padding-right": "--space-8",
+        "--segmentedcontrol-option-small-padding-bottom": "--space-4",
+        "--segmentedcontrol-option-small-padding-left": "--space-8",
+        "--segmentedcontrol-option-padding": "--space-2",
+        "--segmentedcontrol-option-gap": "--space-0"
+      },
+      "config": {},
+      "schemaVersion": 38
+    },
+    "selectbadge": {
+      "name": "my-select-badge",
+      "component": "selectbadge",
+      "createdAt": "2026-05-23T00:58:31.427Z",
+      "updatedAt": "2026-05-24T07:43:37.796Z",
+      "aliases": {
+        "--selectbadge-default-frame-radius": "--radius-md",
+        "--selectbadge-hover-frame-radius": "--radius-md",
+        "--selectbadge-selected-frame-radius": "--radius-md",
+        "--selectbadge-default-frame-border-width": "--border-width-1",
+        "--selectbadge-hover-frame-border-width": "--border-width-1",
+        "--selectbadge-selected-frame-border-width": "--border-width-1",
+        "--selectbadge-default-dot-fill": "transparent",
+        "--selectbadge-default-frame-surface": "color-mix(in srgb, var(--color-neutral-900) 30%, transparent)",
+        "--selectbadge-label-text-transform": "none",
+        "--selectbadge-default-label-font-weight": "--font-weight-normal",
+        "--selectbadge-hover-label-font-weight": "--font-weight-normal",
+        "--selectbadge-selected-label-font-weight": "--font-weight-normal",
+        "--selectbadge-default-label-font-size": "--font-size-sm",
+        "--selectbadge-hover-label-font-size": "--font-size-sm",
+        "--selectbadge-selected-label-font-size": "--font-size-sm",
+        "--selectbadge-default-label": "--text-secondary",
+        "--selectbadge-default-frame-padding": "--space-4",
+        "--selectbadge-hover-frame-padding": "--space-4",
+        "--selectbadge-selected-frame-padding": "--space-4",
+        "--selectbadge-hover-frame-surface": "--color-neutral-850",
+        "--selectbadge-hover-label": "--text-brand",
+        "--selectbadge-default-label-line-height": "--line-height-tighter",
+        "--selectbadge-hover-label-line-height": "--line-height-tighter",
+        "--selectbadge-selected-label-line-height": "--line-height-tighter",
+        "--selectbadge-default-frame-border": "--border-neutral-medium",
+        "--selectbadge-default-dot-border": "--border-neutral-medium",
+        "--selectbadge-hover-frame-border": "--border-brand-medium",
+        "--selectbadge-hover-dot-border": "--border-brand-strong"
+      },
+      "config": {},
+      "schemaVersion": 38
+    },
+    "sidenavigation": {
+      "name": "default",
+      "component": "sidenavigation",
+      "createdAt": "2026-05-27T22:34:31.620Z",
+      "updatedAt": "2026-06-04T22:26:56.268Z",
+      "aliases": {
+        "--sidenavigation-panel-surface": "--surface-canvas-lower",
+        "--sidenavigation-panel-border": "--border-canvas-faint",
+        "--sidenavigation-panel-border-width": "--border-width-1",
+        "--sidenavigation-panel-padding": "--space-16",
+        "--sidenavigation-panel-section-gap": "--space-4",
+        "--sidenavigation-panel-item-padding": "--space-32",
+        "--sidenavigation-panel-footer-gap": "--space-16",
+        "--sidenavigation-open-duration": "--duration-200",
+        "--sidenavigation-open-easing": "--ease-out-quart",
+        "--sidenavigation-close-duration": "--duration-150",
+        "--sidenavigation-close-easing": "--ease-out-quart",
+        "--sidenavigation-title-gap": "--space-8",
+        "--sidenavigation-title-radius": "--radius-md",
+        "--sidenavigation-title-label-surface": "--color-transparent",
+        "--sidenavigation-title-label-border": "--border-canvas-faint",
+        "--sidenavigation-title-label-border-width": "--border-width-1",
+        "--sidenavigation-title-label-radius": "--radius-md",
+        "--sidenavigation-title-label-padding": "--space-6",
+        "--sidenavigation-title-default-surface": "--color-transparent",
+        "--sidenavigation-title-default-border": "--border-canvas-faint",
+        "--sidenavigation-title-default-border-width": "--border-width-1",
+        "--sidenavigation-title-default-padding": "--space-12",
+        "--sidenavigation-title-default-indicator": "--color-transparent",
+        "--sidenavigation-title-default-indicator-width": "--border-width-3",
+        "--sidenavigation-title-default-label": "--text-primary",
+        "--sidenavigation-title-default-label-font-family": "--font-display",
+        "--sidenavigation-title-default-label-font-size": "--font-size-2xl",
+        "--sidenavigation-title-default-label-font-weight": "--font-weight-bold",
+        "--sidenavigation-title-default-label-line-height": "--line-height-tighter",
+        "--sidenavigation-title-hover-surface": "--color-transparent",
+        "--sidenavigation-title-hover-border": "--border-canvas-faint",
+        "--sidenavigation-title-hover-border-width": "--border-width-1",
+        "--sidenavigation-title-hover-padding": "--space-12",
+        "--sidenavigation-title-hover-indicator": "--color-transparent",
+        "--sidenavigation-title-hover-indicator-width": "--border-width-3",
+        "--sidenavigation-title-hover-label": "--text-primary",
+        "--sidenavigation-title-hover-label-font-family": "--font-display",
+        "--sidenavigation-title-hover-label-font-size": "--font-size-2xl",
+        "--sidenavigation-title-hover-label-font-weight": "--font-weight-bold",
+        "--sidenavigation-title-hover-label-line-height": "--line-height-tighter",
+        "--sidenavigation-title-selected-surface": "--surface-canvas-low",
+        "--sidenavigation-title-selected-border": "--border-canvas-faint",
+        "--sidenavigation-title-selected-border-width": "--border-width-1",
+        "--sidenavigation-title-selected-padding": "--space-12",
+        "--sidenavigation-title-selected-indicator": "--border-brand-medium",
+        "--sidenavigation-title-selected-indicator-width": "--border-width-3",
+        "--sidenavigation-title-selected-label": "--text-primary",
+        "--sidenavigation-title-selected-label-font-family": "--font-display",
+        "--sidenavigation-title-selected-label-font-size": "--font-size-2xl",
+        "--sidenavigation-title-selected-label-font-weight": "--font-weight-bold",
+        "--sidenavigation-title-selected-label-line-height": "--line-height-tighter",
+        "--sidenavigation-toggle-default-surface": "--color-transparent",
+        "--sidenavigation-toggle-default-border": "--border-brand-medium",
+        "--sidenavigation-toggle-default-border-width": "--border-width-1",
+        "--sidenavigation-toggle-default-radius": "--radius-md",
+        "--sidenavigation-toggle-default-padding": "--space-8",
+        "--sidenavigation-toggle-default-icon": "--text-primary",
+        "--sidenavigation-toggle-default-icon-size": "--icon-size-md",
+        "--sidenavigation-toggle-hover-surface": "--surface-brand-lowest",
+        "--sidenavigation-toggle-hover-border": "--border-brand",
+        "--sidenavigation-toggle-hover-border-width": "--border-width-1",
+        "--sidenavigation-toggle-hover-radius": "--radius-md",
+        "--sidenavigation-toggle-hover-padding": "--space-8",
+        "--sidenavigation-toggle-hover-icon": "--text-brand",
+        "--sidenavigation-toggle-hover-icon-size": "--icon-size-md",
+        "--sidenavigation-section-default-surface": "--color-transparent",
+        "--sidenavigation-section-default-indicator": "--color-transparent",
+        "--sidenavigation-section-default-indicator-width": "--border-width-3",
+        "--sidenavigation-section-default-text": "--text-primary",
+        "--sidenavigation-section-default-text-font-family": "--font-sans",
+        "--sidenavigation-section-default-text-font-size": "--font-size-lg",
+        "--sidenavigation-section-default-text-font-weight": "--font-weight-medium",
+        "--sidenavigation-section-default-text-line-height": "--line-height-normal",
+        "--sidenavigation-section-hover-surface": "--surface-canvas",
+        "--sidenavigation-section-hover-indicator": "--color-transparent",
+        "--sidenavigation-section-hover-indicator-width": "--border-width-3",
+        "--sidenavigation-section-hover-text": "--text-primary",
+        "--sidenavigation-section-hover-text-font-family": "--font-sans",
+        "--sidenavigation-section-hover-text-font-size": "--font-size-lg",
+        "--sidenavigation-section-hover-text-font-weight": "--font-weight-medium",
+        "--sidenavigation-section-hover-text-line-height": "--line-height-normal",
+        "--sidenavigation-section-selected-surface": "--surface-canvas-low",
+        "--sidenavigation-section-selected-indicator": "--border-brand-medium",
+        "--sidenavigation-section-selected-indicator-width": "--border-width-3",
+        "--sidenavigation-section-selected-text": "--text-primary",
+        "--sidenavigation-section-selected-text-font-family": "--font-sans",
+        "--sidenavigation-section-selected-text-font-size": "--font-size-lg",
+        "--sidenavigation-section-selected-text-font-weight": "--font-weight-medium",
+        "--sidenavigation-section-selected-text-line-height": "--line-height-normal",
+        "--sidenavigation-item-default-surface": "--color-transparent",
+        "--sidenavigation-item-default-padding": "--space-6",
+        "--sidenavigation-item-default-indicator": "--color-transparent",
+        "--sidenavigation-item-default-indicator-width": "--border-width-3",
+        "--sidenavigation-item-default-text": "--text-tertiary",
+        "--sidenavigation-item-default-text-font-family": "--font-sans",
+        "--sidenavigation-item-default-text-font-size": "--font-size-md",
+        "--sidenavigation-item-default-text-font-weight": "--font-weight-semibold",
+        "--sidenavigation-item-default-text-line-height": "--line-height-normal",
+        "--sidenavigation-item-hover-surface": "--surface-canvas",
+        "--sidenavigation-item-hover-padding": "--space-6",
+        "--sidenavigation-item-hover-indicator": "--color-transparent",
+        "--sidenavigation-item-hover-indicator-width": "--border-width-3",
+        "--sidenavigation-item-hover-text": "--text-secondary",
+        "--sidenavigation-item-hover-text-font-family": "--font-sans",
+        "--sidenavigation-item-hover-text-font-size": "--font-size-md",
+        "--sidenavigation-item-hover-text-font-weight": "--font-weight-light",
+        "--sidenavigation-item-hover-text-line-height": "--line-height-normal",
+        "--sidenavigation-item-selected-surface": "--surface-canvas-low",
+        "--sidenavigation-item-selected-padding": "--space-6",
+        "--sidenavigation-item-selected-indicator": "--border-brand-medium",
+        "--sidenavigation-item-selected-indicator-width": "--border-width-3",
+        "--sidenavigation-item-selected-text": "--text-primary",
+        "--sidenavigation-item-selected-text-font-family": "--font-sans",
+        "--sidenavigation-item-selected-text-font-size": "--font-size-md",
+        "--sidenavigation-item-selected-text-font-weight": "--font-weight-normal",
+        "--sidenavigation-item-selected-text-line-height": "--line-height-normal",
+        "--sidenavigation-footer-default-surface": "--color-transparent",
+        "--sidenavigation-footer-default-padding": "--space-8",
+        "--sidenavigation-footer-default-gap": "--space-8",
+        "--sidenavigation-footer-default-indicator": "--color-transparent",
+        "--sidenavigation-footer-default-indicator-width": "--border-width-3",
+        "--sidenavigation-footer-default-icon": "--text-muted",
+        "--sidenavigation-footer-default-icon-size": "--icon-size-xs",
+        "--sidenavigation-footer-default-text": "--text-tertiary",
+        "--sidenavigation-footer-default-text-font-family": "--font-sans",
+        "--sidenavigation-footer-default-text-font-size": "--font-size-sm",
+        "--sidenavigation-footer-default-text-font-weight": "--font-weight-light",
+        "--sidenavigation-footer-default-text-line-height": "--line-height-normal",
+        "--sidenavigation-footer-hover-surface": "--surface-canvas",
+        "--sidenavigation-footer-hover-padding": "--space-8",
+        "--sidenavigation-footer-hover-gap": "--space-8",
+        "--sidenavigation-footer-hover-indicator": "--color-transparent",
+        "--sidenavigation-footer-hover-indicator-width": "--border-width-3",
+        "--sidenavigation-footer-hover-icon": "--text-secondary",
+        "--sidenavigation-footer-hover-icon-size": "--icon-size-xs",
+        "--sidenavigation-footer-hover-text": "--text-secondary",
+        "--sidenavigation-footer-hover-text-font-family": "--font-sans",
+        "--sidenavigation-footer-hover-text-font-size": "--font-size-sm",
+        "--sidenavigation-footer-hover-text-font-weight": "--font-weight-light",
+        "--sidenavigation-footer-hover-text-line-height": "--line-height-normal",
+        "--sidenavigation-footer-selected-surface": "--surface-canvas-low",
+        "--sidenavigation-footer-selected-padding": "--space-8",
+        "--sidenavigation-footer-selected-gap": "--space-8",
+        "--sidenavigation-footer-selected-indicator": "--border-brand-medium",
+        "--sidenavigation-footer-selected-indicator-width": "--border-width-3",
+        "--sidenavigation-footer-selected-icon": "--text-primary",
+        "--sidenavigation-footer-selected-icon-size": "--icon-size-xs",
+        "--sidenavigation-footer-selected-text": "--text-primary",
+        "--sidenavigation-footer-selected-text-font-family": "--font-sans",
+        "--sidenavigation-footer-selected-text-font-size": "--font-size-sm",
+        "--sidenavigation-footer-selected-text-font-weight": "--font-weight-normal",
+        "--sidenavigation-footer-selected-text-line-height": "--line-height-normal"
+      },
+      "schemaVersion": 38
+    },
+    "slotprobe": {
+      "name": "default",
+      "component": "slotprobe",
+      "createdAt": "2026-05-14T12:36:18.255Z",
+      "updatedAt": "2026-05-14T12:36:18.255Z",
+      "aliases": {},
+      "schemaVersion": 38
+    },
+    "stat": {
+      "name": "default",
+      "component": "stat",
+      "createdAt": "2026-05-28T01:20:38.464Z",
+      "updatedAt": "2026-05-28T01:20:38.464Z",
+      "aliases": {
+        "--stat-primary-surface": "--surface-brand",
+        "--stat-primary-border": "--border-brand",
+        "--stat-primary-radius": "--radius-md",
+        "--stat-primary-padding": "--space-16",
+        "--stat-primary-value-text": "--text-primary",
+        "--stat-primary-value-font-family": "--font-display",
+        "--stat-primary-value-font-size": "--font-size-2xl",
+        "--stat-primary-value-font-weight": "--font-weight-bold",
+        "--stat-primary-label-text": "--text-secondary",
+        "--stat-primary-label-font-family": "--font-sans",
+        "--stat-primary-label-font-size": "--font-size-sm",
+        "--stat-primary-hover-surface": "--surface-brand-high",
+        "--stat-subtle-surface": "--surface-neutral",
+        "--stat-subtle-border": "--border-neutral",
+        "--stat-subtle-radius": "--radius-md",
+        "--stat-subtle-padding": "--space-16",
+        "--stat-subtle-value-text": "--text-primary",
+        "--stat-subtle-value-font-family": "--font-display",
+        "--stat-subtle-value-font-size": "--font-size-2xl",
+        "--stat-subtle-value-font-weight": "--font-weight-bold",
+        "--stat-subtle-label-text": "--text-tertiary",
+        "--stat-subtle-label-font-family": "--font-sans",
+        "--stat-subtle-label-font-size": "--font-size-sm",
+        "--stat-subtle-hover-surface": "--surface-neutral-high"
+      },
+      "schemaVersion": 38
+    },
+    "tabbar": {
+      "name": "default",
+      "component": "tabbar",
+      "createdAt": "2026-05-12T01:57:26.390Z",
+      "updatedAt": "2026-05-29T23:54:51.155Z",
+      "aliases": {
+        "--tabbar-bar-hairline-color": "--border-neutral-subtle",
+        "--tabbar-bar-hairline-width": "--border-width-1",
+        "--tabbar-bar-top-margin": "--space-0",
+        "--tabbar-bar-bottom-padding": "--space-0",
+        "--tabbar-bar-bottom-margin": "--space-0",
+        "--tabbar-tab-gap": "--space-2",
+        "--tabbar-default-text": "--text-tertiary",
+        "--tabbar-default-text-font-family": "--font-sans",
+        "--tabbar-default-text-font-size": "--font-size-md",
+        "--tabbar-default-text-font-weight": "--font-weight-light",
+        "--tabbar-default-text-line-height": "--line-height-normal",
+        "--tabbar-default-icon-size": "--icon-size-md",
+        "--tabbar-default-padding": "--space-8",
+        "--tabbar-default-border": "--color-transparent",
+        "--tabbar-default-surface": "--color-transparent",
+        "--tabbar-default-tab-border-color": "--color-transparent",
+        "--tabbar-default-tab-border-width": "--border-width-0",
+        "--tabbar-default-tab-top-radius": "--radius-none",
+        "--tabbar-default-tab-bottom-radius": "--radius-none",
+        "--tabbar-default-indicator-width": "--border-width-2",
+        "--tabbar-hover-text": "--text-secondary",
+        "--tabbar-hover-surface": "--surface-neutral-lower",
+        "--tabbar-hover-text-font-family": "--font-sans",
+        "--tabbar-hover-text-font-size": "--font-size-md",
+        "--tabbar-hover-text-font-weight": "--font-weight-light",
+        "--tabbar-hover-text-line-height": "--line-height-normal",
+        "--tabbar-hover-icon-size": "--icon-size-md",
+        "--tabbar-hover-padding": "--space-8",
+        "--tabbar-hover-border": "--color-transparent",
+        "--tabbar-hover-tab-border-color": "--color-transparent",
+        "--tabbar-hover-tab-border-width": "--border-width-0",
+        "--tabbar-hover-tab-top-radius": "--radius-none",
+        "--tabbar-hover-tab-bottom-radius": "--radius-none",
+        "--tabbar-hover-indicator-width": "--border-width-2",
+        "--tabbar-selected-text": "--text-primary",
+        "--tabbar-selected-border": "--color-brand-500",
+        "--tabbar-selected-surface": "--tint-low",
+        "--tabbar-selected-text-font-family": "--font-sans",
+        "--tabbar-selected-text-font-size": "--font-size-md",
+        "--tabbar-selected-text-font-weight": "--font-weight-light",
+        "--tabbar-selected-text-line-height": "--line-height-normal",
+        "--tabbar-selected-icon-size": "--icon-size-md",
+        "--tabbar-selected-padding": "--space-8",
+        "--tabbar-selected-tab-border-color": "--color-transparent",
+        "--tabbar-selected-tab-border-width": "--border-width-0",
+        "--tabbar-selected-tab-top-radius": "--radius-none",
+        "--tabbar-selected-tab-bottom-radius": "--radius-none",
+        "--tabbar-selected-indicator-width": "--border-width-2",
+        "--tabbar-disabled-text": "--text-disabled",
+        "--tabbar-disabled-text-font-family": "--font-sans",
+        "--tabbar-disabled-text-font-size": "--font-size-md",
+        "--tabbar-disabled-text-font-weight": "--font-weight-light",
+        "--tabbar-disabled-text-line-height": "--line-height-normal",
+        "--tabbar-disabled-icon-size": "--icon-size-md",
+        "--tabbar-disabled-padding": "--space-8",
+        "--tabbar-disabled-border": "--color-transparent",
+        "--tabbar-disabled-surface": "--color-transparent",
+        "--tabbar-disabled-tab-border-color": "--color-transparent",
+        "--tabbar-disabled-tab-border-width": "--border-width-0",
+        "--tabbar-disabled-tab-top-radius": "--radius-none",
+        "--tabbar-disabled-tab-bottom-radius": "--radius-none",
+        "--tabbar-disabled-indicator-width": "--border-width-2"
+      },
+      "schemaVersion": 38
+    },
+    "table": {
+      "name": "my-table",
+      "component": "table",
+      "createdAt": "2026-05-22T23:33:52.440Z",
+      "updatedAt": "2026-05-23T11:38:52.521Z",
+      "aliases": {
+        "--table-default-radius": "--radius-md",
+        "--table-default-surface": "--color-transparent",
+        "--table-default-border": "--border-canvas",
+        "--table-default-border-width": "--border-width-1",
+        "--table-default-shadow": "--shadow-md",
+        "--table-default-header-surface": "--surface-brand",
+        "--table-default-header-text": "--text-primary",
+        "--table-default-header-font-family": "--font-sans",
+        "--table-default-header-font-size": "--font-size-md",
+        "--table-default-header-font-weight": "--font-weight-medium",
+        "--table-default-header-line-height": "--line-height-none",
+        "--table-default-header-padding": "--space-12",
+        "--table-default-header-hairline-color": "--border-neutral-subtle",
+        "--table-default-header-hairline-width": "--border-width-1",
+        "--table-default-cell-text": "--text-secondary",
+        "--table-default-cell-font-family": "--font-sans",
+        "--table-default-cell-font-size": "--font-size-sm",
+        "--table-default-cell-font-weight": "--font-weight-normal",
+        "--table-default-cell-line-height": "--line-height-normal",
+        "--table-default-cell-padding": "--space-8",
+        "--table-default-row-surface": "color-mix(in srgb, var(--color-neutral-900) 91%, transparent)",
+        "--table-default-row-hairline-color": "--border-neutral-subtle",
+        "--table-default-row-hairline-width": "--border-width-1",
+        "--table-default-row-stripe-surface": "color-mix(in srgb, var(--color-neutral-850) 72%, transparent)",
+        "--table-default-column-hairline-color": "--border-neutral-faint",
+        "--table-default-column-hairline-width": "--border-width-1"
+      },
+      "config": {},
+      "schemaVersion": 38
+    },
+    "toggle": {
+      "name": "default",
+      "component": "toggle",
+      "createdAt": "2026-04-18T02:43:11.333Z",
+      "updatedAt": "2026-05-29T23:54:51.156Z",
+      "aliases": {
+        "--toggle-track-surface": "--surface-neutral",
+        "--toggle-track-border": "--border-neutral",
+        "--toggle-track-border-width": "--border-width-1",
+        "--toggle-track-radius": "--radius-full",
+        "--toggle-track-padding": "--space-2",
+        "--toggle-thumb-surface": "--surface-neutral-highest",
+        "--toggle-thumb-border": "--border-neutral-strong",
+        "--toggle-thumb-size": "--font-size-md",
+        "--toggle-label": "--text-primary",
+        "--toggle-label-font-family": "--font-sans",
+        "--toggle-label-font-size": "--font-size-sm",
+        "--toggle-label-font-weight": "--font-weight-normal",
+        "--toggle-gap": "--space-8",
+        "--toggle-hover-track-surface": "--surface-neutral-high",
+        "--toggle-hover-thumb-surface": "--text-primary",
+        "--toggle-on-track-surface": "--surface-brand-high",
+        "--toggle-on-track-border": "--border-brand",
+        "--toggle-on-thumb-surface": "--text-primary",
+        "--toggle-on-thumb-border": "--border-brand-strong",
+        "--toggle-on-hover-track-surface": "--surface-brand-higher",
+        "--toggle-on-hover-thumb-surface": "--text-primary",
+        "--toggle-disabled-track-surface": "--surface-neutral-lower",
+        "--toggle-disabled-thumb-surface": "--surface-neutral",
+        "--toggle-disabled-label": "--text-disabled"
+      },
+      "schemaVersion": 38
+    },
+    "tooltip": {
+      "name": "my-tooltip",
+      "component": "tooltip",
+      "createdAt": "2026-05-23T01:25:11.062Z",
+      "updatedAt": "2026-05-23T13:24:02.148Z",
+      "aliases": {
+        "--tooltip-surface": "color-mix(in srgb, var(--surface-neutral-lower) 90%, transparent)",
+        "--tooltip-text": "--text-secondary",
+        "--tooltip-text-font-family": "--font-sans",
+        "--tooltip-text-font-size": "--font-size-sm",
+        "--tooltip-text-font-weight": "--font-weight-normal",
+        "--tooltip-text-line-height": "--line-height-normal",
+        "--tooltip-border": "--border-neutral-subtle",
+        "--tooltip-border-width": "--border-width-2",
+        "--tooltip-radius": "--radius-md",
+        "--tooltip-padding": "--space-2",
+        "--tooltip-shadow": "--shadow-sm",
+        "--tooltip-padding-top": "--space-2",
+        "--tooltip-padding-right": "--space-8",
+        "--tooltip-padding-bottom": "--space-2",
+        "--tooltip-padding-left": "--space-8"
+      },
+      "config": {},
+      "schemaVersion": 38
+    }
+  },
+  "componentSchemaVersion": 38
+}

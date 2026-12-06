@@ -1,0 +1,26 @@
+{
+  "name": "my-progress-bar",
+  "component": "progressbar",
+  "createdAt": "2026-05-20T01:04:54.418Z",
+  "updatedAt": "2026-05-27T23:50:09.009Z",
+  "aliases": {
+    "--progressbar-track-surface": "color-mix(in srgb, var(--surface-neutral-lowest) 80%, transparent)",
+    "--progressbar-track-border": "--border-neutral",
+    "--progressbar-track-border-width": "--border-width-1",
+    "--progressbar-track-height": "--space-20",
+    "--progressbar-radius": "--radius-full",
+    "--progressbar-fill": "linear-gradient(225deg, var(--color-brand-500) 0%, var(--color-accent-500) 100%)",
+    "--progressbar-label": "--text-secondary",
+    "--progressbar-label-font-family": "--font-sans",
+    "--progressbar-label-font-size": "--font-size-sm",
+    "--progressbar-label-font-weight": "--font-weight-light",
+    "--progressbar-label-line-height": "--line-height-relaxed",
+    "--progressbar-value": "--text-tertiary",
+    "--progressbar-value-font-family": "--font-mono",
+    "--progressbar-value-font-size": "--font-size-xs",
+    "--progressbar-value-font-weight": "--font-weight-light",
+    "--progressbar-value-line-height": "--line-height-normal"
+  },
+  "config": {},
+  "schemaVersion": 38
+}

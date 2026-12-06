@@ -10,5 +10,6 @@
     "--panel-stage-padding": "--space-16",
     "--panel-stage-inline-padding": "--space-16",
     "--panel-stage-gap": "--space-16"
-  }
+  },
+  "schemaVersion": 38
 }

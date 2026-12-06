@@ -58,7 +58,7 @@
     height: 100%;
     width: auto;
     display: block;
-    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.55));
+    filter: drop-shadow(0 4px 10px var(--scrim));
     user-select: none;
     transform-origin: center center;
     transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
@@ -82,7 +82,7 @@
     width: auto;
     display: block;
     overflow: visible;
-    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.75));
+    filter: drop-shadow(0 2px 4px var(--scrim-high));
   }
   /* Orange fill is clipped offscreen below the text by default. */
   .rune-overlay :global(.rune-reveal) {

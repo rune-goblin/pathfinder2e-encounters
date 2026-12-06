@@ -52,10 +52,12 @@
   }
 
   .text {
-    font-family: var(--font-sans);
-    font-size: var(--font-size-2xl);
+    font-family: var(--body-2xl-font-family);
+    font-size: var(--body-2xl-font-size);
+    font-weight: var(--body-2xl-font-weight);
+    letter-spacing: var(--body-2xl-letter-spacing);
     color: var(--text-secondary);
-    line-height: var(--line-height-relaxed);
+    line-height: var(--body-2xl-line-height);
   }
 
   .hal-column {

@@ -10,9 +10,8 @@
     "--segmentedcontrol-bar-radius": "--radius-xl",
     "--segmentedcontrol-bar-padding": "--space-4",
     "--segmentedcontrol-bar-gap": "--space-8",
-    "--segmentedcontrol-divider-color": "--border-neutral",
-    "--segmentedcontrol-divider-thickness": "--border-width-1",
-    "--segmentedcontrol-divider-height": "--space-20",
+    "--segmentedcontrol-hairline-color": "--border-neutral",
+    "--segmentedcontrol-hairline-width": "--border-width-1",
     "--segmentedcontrol-option-text": "--text-primary",
     "--segmentedcontrol-option-text-font-family": "--font-sans",
     "--segmentedcontrol-option-text-font-size": "--font-size-sm",
@@ -27,7 +26,6 @@
     "--segmentedcontrol-option-hover-text-font-weight": "--font-weight-normal",
     "--segmentedcontrol-option-hover-text-line-height": "--line-height-normal",
     "--segmentedcontrol-option-hover-icon": "--text-secondary",
-    "--segmentedcontrol-option-hover-icon-size": "--icon-size-md",
     "--segmentedcontrol-selected-surface": "--surface-brand",
     "--segmentedcontrol-selected-text": "--text-primary",
     "--segmentedcontrol-selected-text-font-family": "--font-sans",
@@ -35,7 +33,6 @@
     "--segmentedcontrol-selected-text-font-weight": "--font-weight-semibold",
     "--segmentedcontrol-selected-text-line-height": "--line-height-normal",
     "--segmentedcontrol-selected-icon": "--text-primary",
-    "--segmentedcontrol-selected-icon-size": "--icon-size-md",
     "--segmentedcontrol-selected-border": "--border-brand",
     "--segmentedcontrol-selected-border-width": "--border-width-1",
     "--segmentedcontrol-selected-radius": "--radius-md",
@@ -45,9 +42,8 @@
     "--segmentedcontrol-disabled-text-font-size": "--font-size-sm",
     "--segmentedcontrol-disabled-text-font-weight": "--font-weight-light",
     "--segmentedcontrol-disabled-text-line-height": "--line-height-normal",
-    "--segmentedcontrol-disabled-icon": "--text-tertiary",
-    "--segmentedcontrol-disabled-icon-size": "--icon-size-md"
+    "--segmentedcontrol-disabled-icon": "--text-tertiary"
   },
   "config": {},
-  "schemaVersion": 6
+  "schemaVersion": 38
 }

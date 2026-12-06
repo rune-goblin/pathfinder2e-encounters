@@ -27,6 +27,6 @@
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.2.0",
-    "@motion-proto/live-tokens": "^0.38.0"
+    "@motion-proto/live-tokens": "^0.101.4"
   }
 }
