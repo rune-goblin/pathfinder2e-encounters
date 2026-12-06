@@ -16,7 +16,7 @@ npm run dev      # vite dev server
 npm run build    # production build to dist/
 npm run check    # svelte-check
 npm test         # vitest
-npm run scrape   # regenerate public/creatures.json from Archives of Nethys
+npm run scrape   # regenerate src/app/data/creatures.json (needs git)
 ```
 
 ## Layout
@@ -52,6 +52,10 @@ orchestration, overlay mount, editor route dispatch) lives in the library.
 ## Scripts
 
 - `scripts/scrape.mjs` — AoN Elasticsearch scraper for creature data
+- `scripts/foundry.mjs` — adds creatures AoN lacks from the Foundry VTT pf2e
+  system's compendium packs. AoN lists each adventure's back-of-book bestiary;
+  Foundry also stats every in-adventure and PFS scenario NPC. Foundry creatures
+  carry an `f:` id prefix and have no AoN link.
 - `scripts/check-no-style-imports.mjs`, `scripts/check-editor-font-isolation.mjs`,
   `scripts/smoke-install.sh` — live-tokens CI utilities, kept here from the
   initial scaffold for reference

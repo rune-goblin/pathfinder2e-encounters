@@ -4,6 +4,7 @@
 import { writeFile, mkdir } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { fetchFoundryCreatures } from "./foundry.mjs";
 
 const ES_URL = "https://elasticsearch.aonprd.com/aon/_search";
 const PAGE_SIZE = 1000;
@@ -196,7 +197,8 @@ async function main() {
   }
   process.stdout.write("\n");
 
-  creatures.sort((a, b) => Number(a.id) - Number(b.id));
+  creatures.push(...(await fetchFoundryCreatures(creatures, sourceYears)));
+  creatures.sort((a, b) => a.id.localeCompare(b.id, "en", { numeric: true }));
   await emit(creatures);
   await emitSources(sourceYears);
 }

@@ -47,6 +47,12 @@ export const SIZE_ABBR: Record<string, string> = {
   Gargantuan: 'Gtn',
 };
 
+// Creatures imported from the Foundry pf2e packs carry this id prefix and have no AoN page.
+export function aonUrl(c: Creature): string | null {
+  if (c.id.startsWith('f:')) return null;
+  return `https://2e.aonprd.com/${c.npc ? 'NPCs.aspx' : 'Monsters.aspx'}?ID=${c.id}`;
+}
+
 export function sizeLabel(s: string): string {
   return SIZE_ABBR[s] ?? s;
 }
