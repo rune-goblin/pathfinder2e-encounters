@@ -4,7 +4,7 @@
   import Dialog from '@motion-proto/live-tokens/components/Dialog.svelte';
   import AddButton from './AddButton.svelte';
   import OpenInNewButton from './OpenInNewButton.svelte';
-  import { sizeLabel, type Creature, type ColumnKey } from './encounter';
+  import { aonUrl, sizeLabel, type Creature, type ColumnKey } from './encounter';
 
   interface Props {
     creatures: Creature[];
@@ -66,11 +66,6 @@
   function setSort(col: 'name' | 'level') {
     if (sortBy === col) sortDesc = !sortDesc;
     else { sortBy = col; sortDesc = false; }
-  }
-
-  function openAon(c: Creature) {
-    const base = c.npc ? 'NPCs.aspx' : 'Monsters.aspx';
-    window.open(`https://2e.aonprd.com/${base}?ID=${c.id}`, '_blank');
   }
 
   const filtered = $derived.by(() => {
@@ -163,12 +158,15 @@
         <colgroup>{@render cols()}</colgroup>
         <tbody>
           {#each filtered as c (c.id)}
+            {@const url = aonUrl(c)}
             <tr ondblclick={() => onAdd(c)}>
               <td class="action-cell">
                 <AddButton title="Add to encounter" onclick={() => onAdd(c)} />
               </td>
               <td class="action-cell">
-                <OpenInNewButton title="Open on Archives of Nethys" onclick={() => openAon(c)} />
+                {#if url}
+                  <OpenInNewButton title="Open on Archives of Nethys" onclick={() => window.open(url, '_blank')} />
+                {/if}
               </td>
               {#if columnVisibility.name}<td>{c.name}</td>{/if}
               {#if columnVisibility.level}<td>{c.level}</td>{/if}

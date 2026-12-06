@@ -4,12 +4,28 @@
     "year": 2021
   },
   {
+    "title": "A Name that Means Death",
+    "year": 2026
+  },
+  {
+    "title": "A Vast Abyss Above",
+    "year": 2026
+  },
+  {
     "title": "Abomination Vaults Hardcover",
     "year": 2022
   },
   {
     "title": "Absalom, City of Lost Omens",
     "year": 2021
+  },
+  {
+    "title": "Against Hell",
+    "year": 2026
+  },
+  {
+    "title": "Among the Thorns",
+    "year": 2026
   },
   {
     "title": "Battlecry!",
@@ -32,16 +48,32 @@
     "year": 2019
   },
   {
+    "title": "Castle Grounds",
+    "year": 2026
+  },
+  {
     "title": "Character Guide",
     "year": 2019
+  },
+  {
+    "title": "Cheliax, Infernal Inheritance",
+    "year": 2026
   },
   {
     "title": "Claws of the Tyrant",
     "year": 2025
   },
   {
+    "title": "Coils of the King",
+    "year": 2026
+  },
+  {
     "title": "Core Rulebook",
     "year": 2019
+  },
+  {
+    "title": "Corentyn",
+    "year": 2026
   },
   {
     "title": "Crown of the Kobold King",
@@ -52,16 +84,44 @@
     "year": 2022
   },
   {
-    "title": "Dark Archives (Remastered)",
+    "title": "Dark Archive (Remastered)",
     "year": 2026
   },
   {
-    "title": "Draconic Codex\r\n",
+    "title": "Dead Man's Party",
+    "year": 2026
+  },
+  {
+    "title": "Devils of Chitterwood",
+    "year": 2026
+  },
+  {
+    "title": "Down with King Stankus!",
+    "year": 2024
+  },
+  {
+    "title": "Draconic Codex",
     "year": 2025
+  },
+  {
+    "title": "Echoes in the Earth",
+    "year": 2026
+  },
+  {
+    "title": "Feybound",
+    "year": 2019
+  },
+  {
+    "title": "Five Hundred Feet to Freedom",
+    "year": 2026
   },
   {
     "title": "Foolish Housekeeping and Other Articles",
     "year": 2025
+  },
+  {
+    "title": "For the Cause",
+    "year": 2026
   },
   {
     "title": "Gamemastery Guide",
@@ -72,11 +132,23 @@
     "year": 2025
   },
   {
+    "title": "Gathering Allies",
+    "year": 2026
+  },
+  {
     "title": "Grand Bazaar",
     "year": 2021
   },
   {
+    "title": "Hellcoast Heresies",
+    "year": 2026
+  },
+  {
     "title": "Hellfire Dispatches",
+    "year": 2026
+  },
+  {
+    "title": "High Seas",
     "year": 2026
   },
   {
@@ -106,6 +178,10 @@
   {
     "title": "Malevolence",
     "year": 2021
+  },
+  {
+    "title": "Midnight Burning",
+    "year": 2026
   },
   {
     "title": "Monster Core",
@@ -166,6 +242,14 @@
   {
     "title": "NPC Core",
     "year": 2025
+  },
+  {
+    "title": "Operation Broken Key",
+    "year": 2026
+  },
+  {
+    "title": "Paizo Blog: It's Foolish To Go Alone",
+    "year": null
   },
   {
     "title": "Pathfinder #145: Hellknight Hill",
@@ -420,6 +504,10 @@
     "year": 2024
   },
   {
+    "title": "Pathfinder #207: The Resurrection Flood",
+    "year": null
+  },
+  {
     "title": "Pathfinder #208: Hoof, Cinder, and Storm",
     "year": 2024
   },
@@ -464,16 +552,164 @@
     "year": 2025
   },
   {
+    "title": "Pathfinder #219: Lord of the Trinity Star",
+    "year": 2025
+  },
+  {
+    "title": "Pathfinder #220: Crypt of Runes",
+    "year": 2025
+  },
+  {
+    "title": "Pathfinder #221: Into the Apocalypse Archive",
+    "year": 2026
+  },
+  {
     "title": "Pathfinder #222: Hellbreakers",
     "year": 2026
   },
   {
-    "title": "Pathfinder Adventure Path #219: Lord of the Trinity Star",
-    "year": 2025
+    "title": "Pathfinder #223: Hell's Destiny",
+    "year": 2026
+  },
+  {
+    "title": "Pathfinder #224: Bastion of Blasphemies",
+    "year": 2026
+  },
+  {
+    "title": "Pathfinder #225: Vaultlines",
+    "year": 2026
+  },
+  {
+    "title": "Pathfinder Abomination Vaults Hardcover Compilation",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventure Path: Gatewalkers",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventure: A Few Flowers More",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventure: A Fistful of Flowers",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventure: Crown of the Kobold King",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventure: Little Trouble in Big Absalom",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventure: Malevolence",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventure: Night of the Gray Death",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventure: Prey for Death",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventure: Rusthenge",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventure: The Enmity Cycle",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventure: The Fall of Plaguestone",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventure: The Scourge of Sheerleaf",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventure: The Slithering",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventure: Things Go to Hell",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventure: Troubles in Otari",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventures: Dark Archive Web Supplement: In Darkness (Remastered)",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Adventures: Troubles in Grayce",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Beginner Box: Secrets of the Unlit Star",
+    "year": null
   },
   {
     "title": "Pathfinder Bestiary 3 Bonus Monster",
     "year": 2021
+  },
+  {
+    "title": "Pathfinder Blog",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Blog: April Fool's Bestiary",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Bounty #1: The Whitefang Wyrm",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Bounty #10: Hillcross Roundup",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Bounty #14: The Blackwood Truce",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Bounty #15: Treasure off the Coast",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Bounty #16: Boom Town Betrayal",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Bounty #17: Sodden Stories",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Bounty #18: From Family Lost",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Bounty #20: Burden in Bloodcove",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Bounty #21: Against the Unliving",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Bounty #3: Shadows and Scarecrows",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Bounty #9: Fishing in Anthusis",
+    "year": null
   },
   {
     "title": "Pathfinder Encounter: Heaving Kobolds",
@@ -484,8 +720,716 @@
     "year": 2021
   },
   {
-    "title": "Pathfinder Game Night: Dawn of the Frogs (Deluxe Adventure)",
+    "title": "Pathfinder Free RPG Day Adventure: The Great Toy Heist",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Game Night: Dawn of the Frogs",
     "year": 2024
+  },
+  {
+    "title": "Pathfinder Kingmaker",
+    "year": null
+  },
+  {
+    "title": "Pathfinder One-Shot #1: Sundered Waves",
+    "year": null
+  },
+  {
+    "title": "Pathfinder One-Shot #2: Dinner at Lionlodge",
+    "year": null
+  },
+  {
+    "title": "Pathfinder One-Shot #4: Mark of the Mantis",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Season of Ghosts Hardcover Compilation",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Intro #1: The Second Confirmation",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Intro: Year of Boundless Wonder",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Intro: Year of Shattered Sanctuaries",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #1: The Sandstone Secret",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #10: The Broken Scales",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #12: Putrid Seeds",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #14: The Swordlord's Challenge",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #15: In the Footsteps of Horror",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #16: The Winter Queen's Dollhouse",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #17: Escorting a Mirage",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #18: Student Exchange",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #19: The Elsewhere Feast",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #2: Unforgiving Fire",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #20: The Dacilane Academy's Show Must Go On",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #21: Infernal Infiltration",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #22: Friends in Need",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #23: Lacking Respect",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #24: Tanuki Trouble",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #25: The Greengold Dilemma",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #27: Within the Glacier",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #3: Grehunde's Gorget",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #4: Port Peril Pub Crawl",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #5: The Dragon who Stole Evoking Day",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #6: Archaeology In Aspenthar",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #7: A Curious Claim",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #8: Shadows of the Black Sovereign",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Quest #9: Wayfinder Origins",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-00: Origin of the Open Road",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-01: The Absalom Initiation",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-02: The Mosquito Witch",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-03: Escaping the Grave",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-04: Bandits of Immenwood",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-05: Trailblazers' Bounty",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-06: Lost on the Spirit Road",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-07: Flooded King's Court",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-08: Revolution on the Riverside",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-09: Star-Crossed Voyages",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-10: Tarnbreaker's Trail",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-11: Flames of Rebellion",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-12: The Burden of Envy",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-13: Devil at the Crossroads",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-14: Lions of Katapesh",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-15: The Blooming Catastrophe",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-16: The Perennial Crown Part 1, Opal of Bhopan",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-17: The Perennial Crown Part 2, The Thorned Monarch",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-18: Lodge of the Living God",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-19: Iolite Squad Alpha",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-20: The Lost Legend",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-21: Mistress of the Maze",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-22: Doom of Cassomir",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-24: Lightning Strikes, Stars Fall",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #1-25: Grim Symphony",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-00: The King in Thorns",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-01: Citadel of Corruption",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-02: Mountain of Sea and Sky",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-03: Catastrophe's Spark",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-04: Path of Kings",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-05: Balancing the Scales",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-06: The Crashing Wave",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-07: The Blackros Deception",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-08: A Frosty Mug",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-09: The Seven Secrets of Dacilane Academy",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-10: In Burning Dawn",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-11: The Pathfinder Trials",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-12: Snakes in the Grass",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-13: A Gilded Test",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-14: Lost in Flames",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-15: A Dirge for Sarkoris",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-16: Freedom for Wishes",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-17: Lost Maid of Anactoria",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-18: The Fanciful March of Urwal",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-19: Enter the Pallid Peak",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-20: Breaking the Storm: Bastion in Embers",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-21: In Pursuit of Water",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-22: Breaking the Storm: Excising Ruination",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-23: An Agent's Obligation",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #2-24: Breaking The Storm: Parting Clouds",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-02: The East Hill Haunting",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-04: The Devil-Wrought Disappearance",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-05: Inheritor's Rite",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-06: Struck by Shadows",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-07: The Locked Lodge",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-08: Foundation's Price",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-09: The Secluded Siege",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-10: Delve the Pallid Depths",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-11: No Time for Treason",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-12: Fury's Toll",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-13: Guardian's Covenant",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-14: The Tomb Between Worlds",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-15: Cavern of Sundered Songs",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-16: Escape from Oppara",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-17: Dreams of a Dustbound Isle",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-18: Dacilane Academy's Delightful Disaster",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #3-19: Mean Streets of Shadow Absalom",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-02: Return to the Grave",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-03: Linnorm's Legacy",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-04: To Seek the Heart of Calamity",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-05: The Arclord who Never Was",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-06: Signal from the Electric Laboratory",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-07: A Most Wondrous Exchange!",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-08: Battle for Star's Fate",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-09: Killer in the Golden Mask",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-10: Arclord's Abode",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-11: Prisoners of the Electric Castle",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-12: Negotiations for the Star Gun",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-13: Within the Prairies",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-14: Shattering Golden Chains",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-15: In Glorious Battle",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-16: Dacilane Academy's First Great Prank War",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-17: Trapping the Hag's Claw",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #4-99: Blessings of the Forest",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-01: Intro: Year of Unfettered Exploration",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-03: Heidmarch Heist",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-04: Necessary Introductions",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-05: The Island of the Vibrant Dead",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-06: Ukuja, the First Wall",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-07: Sewer Dragon Crisis",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-08: Protecting the Firelight",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-09: Equal Exchange - Skymetal Hoard",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-10: The Crocodile's Smile",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-11: The Hidden Current",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-12: Mischief in the Maze",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-13: Thick as Thieves",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-14: Poisonous Council",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-15: Cleansing the Flame",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-16: A Lie Told to Strangers",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-17: Stranded on Yesterday's Tide",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-18: Equal Exchanges-Tapestry of the Mind",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-19: Demonic Afterparty",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #5-20: The Rakshasa's Court",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-00: Salt of the Ocean",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-01: Intro to the Year of Immortal Influence",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-02: Rain Falls on the Mountain of Sea and Sky",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-03: Godsrain in a Godless Land",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-04: An Enkindled Carnival",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-05: Silver Bark, Golden Blades",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-06: Rotten Apples",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-07: A God Falls Where Magic Fails",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-08: Upon Wheels and Rime",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-09: The Power of Legends",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-10: Once in Whispers",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-11: The Godsrain and the Dragon",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-12: The Burning of Greensteeples",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-13: All That Glitters",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-14: Twice in Steel",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-15: Lost and Forgotten",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-16: The Heart of the City",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-17: The Devil in the Details",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-18: Symposium on a Fallen God",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-19: What Walks Again",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-20: The Overthrow of Ambition",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #6-99: Under the Eye of the Mantis",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #7-01: Intro to the Year of Battle's Spark: Enough is Enough",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #7-02: Shipyard Sabotage",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #7-03: A Foot in the Door",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #7-04: Sulfuric Negotiations",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #7-05: Battle of the Thorns",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #7-07: Draconic Folly",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #7-08: The Haunted Corridor",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #7-09: The Chitterwood Walks, Part 1: Scrambling the Tribes",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #7-10: Shattered Blades",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #7-11: The Darkness Within",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #7-12: The Chitterwood Walks, Part 2: The Battle of Logas",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #7-14: Brastlewark at War Part 2: The Gnome Liberation",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #7-19: The Lost Legacy",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #7-21: The Home of Empty Breath",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Scenario #7-22: The Handmaiden's Gaze",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Special #3-98: Expedition Into Pallid Peril",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Society Special #3-99: Fate in the Future",
+    "year": null
+  },
+  {
+    "title": "Pathfinder Wake the Dead #5",
+    "year": null
+  },
+  {
+    "title": "PFS Scenario #7-19: The Lost Legacy",
+    "year": 2026
   },
   {
     "title": "Player Core",
@@ -500,8 +1444,16 @@
     "year": 2023
   },
   {
+    "title": "Rotten to the Core",
+    "year": 2026
+  },
+  {
     "title": "Rusthenge",
     "year": 2023
+  },
+  {
+    "title": "Sabotage!",
+    "year": 2026
   },
   {
     "title": "Season of Ghosts (Hardcover)",
@@ -512,24 +1464,124 @@
     "year": 2022
   },
   {
+    "title": "Shingle Scramble",
+    "year": 2025
+  },
+  {
     "title": "Shining Kingdoms",
     "year": 2025
+  },
+  {
+    "title": "Sibilant Rivalry",
+    "year": 2026
+  },
+  {
+    "title": "Springing Sarini Manor",
+    "year": 2026
+  },
+  {
+    "title": "Sweet Tooth",
+    "year": 2026
+  },
+  {
+    "title": "Tailors and Traitors",
+    "year": 2026
+  },
+  {
+    "title": "The Battle of Saringallow",
+    "year": 2026
+  },
+  {
+    "title": "The Builder Reborn",
+    "year": 2026
+  },
+  {
+    "title": "The Cellars",
+    "year": 2026
+  },
+  {
+    "title": "The Count of Petals",
+    "year": 2026
+  },
+  {
+    "title": "The Dead God's Hand",
+    "year": 2026
+  },
+  {
+    "title": "The Disgraced Dollmaker",
+    "year": 2026
+  },
+  {
+    "title": "The Dungeon",
+    "year": 2026
   },
   {
     "title": "The Enmity Cycle",
     "year": 2023
   },
   {
+    "title": "The Eye of Khari",
+    "year": 2026
+  },
+  {
     "title": "The Fall of Plaguestone",
     "year": 2019
+  },
+  {
+    "title": "The Fallen Temple",
+    "year": 2026
+  },
+  {
+    "title": "The Final Damnation",
+    "year": 2026
+  },
+  {
+    "title": "The Haunted Shore",
+    "year": 2026
   },
   {
     "title": "The Mwangi Expanse",
     "year": 2019
   },
   {
+    "title": "The Old Korvosa Slum Crawl",
+    "year": 2024
+  },
+  {
+    "title": "The Palace of Screaming Flesh",
+    "year": 2026
+  },
+  {
+    "title": "The Path River Peeler",
+    "year": 2026
+  },
+  {
+    "title": "The Private Halls",
+    "year": 2026
+  },
+  {
+    "title": "The Reception Halls",
+    "year": 2026
+  },
+  {
     "title": "The Slithering",
     "year": 2020
+  },
+  {
+    "title": "The Towers",
+    "year": 2026
+  },
+  {
+    "title": "The Vault",
+    "year": 2026
+  },
+  {
+    "title": "They Hunger Below",
+    "year": 2026
+  },
+  {
+    "title": "Things Go to Hell",
+    "year": 2026
   },
   {
     "title": "Threshold of Knowledge",
@@ -538,6 +1590,10 @@
   {
     "title": "Tian Xia World Guide",
     "year": 2024
+  },
+  {
+    "title": "Tip of the Spear",
+    "year": 2026
   },
   {
     "title": "Travel Guide",
@@ -552,7 +1608,15 @@
     "year": 2020
   },
   {
+    "title": "War is Hell",
+    "year": 2026
+  },
+  {
     "title": "War of Immortals",
     "year": 2024
+  },
+  {
+    "title": "Wight Queen's Thaw",
+    "year": 2026
   }
 ]
